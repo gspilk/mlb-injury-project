@@ -80,4 +80,4 @@ tarik-skubal-analysis/    notebook + charts
 
 ## Tools
 
-Python (pandas, matplotlib), Jupyter Notebook, Git
+Python (pandas, matplotlib), Jupyter Notebook, Git, Baseball Savant Statcast Search
