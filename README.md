@@ -2,11 +2,11 @@
 
 **Question:** How do MLB players' Statcast metrics change before and after an injury, and does getting velocity back mean a player is fully back?
 
-**Status:** In progress. Pitcher case studies for Gerrit Cole, Tarik Skubal, and Bryce Miller are complete. Next: Matt Brash, Aaron Ashby, and Garrett Crochet, then hitters.
+**Status:** In progress. Pitcher case studies for Gerrit Cole, Tarik Skubal, Bryce Miller, Matt Brash, and Aaron Ashby are complete. Next: Garrett Crochet, then hitters.
 
 ## Data
 
-Pitch-level data from [Baseball Savant](https://baseballsavant.mlb.com/) Statcast Search, downloaded as CSV (about 8,000–14,000 pitches per pitcher). Raw CSVs are not included in this repo.
+Pitch-level data from [Baseball Savant](https://baseballsavant.mlb.com/) Statcast Search, downloaded as CSV (about 3,000–14,000 pitches per pitcher). Raw CSVs are not included in this repo.
 
 Data: Baseball Savant / MLB Statcast. This project is non-commercial.
 
@@ -14,11 +14,12 @@ Data: Baseball Savant / MLB Statcast. This project is non-commercial.
 
 For each pitcher, I:
 
-1. Filtered to four-seam fastballs (`pitch_type == "FF"`) so seasons compare the same pitch.
+1. Filtered to four-seam fastballs (`pitch_type == "FF"`) so seasons compare the same pitch. For pitchers whose main pitch is not the four-seamer, I used that pitch instead or as well (Brash's slider, Ashby's sinker).
 2. Grouped by season (and by start) to get average velocity, spin rate, and arm angle.
 3. Built pitch mix (share of each pitch type per season).
 4. Calculated whiff rate across all pitches: whiffs (swinging strikes) ÷ swings (fouls, balls in play, swinging strikes, foul tips). Bunts are excluded.
 5. Where a pitcher was hurt during a season, split that season by date or by month to see changes that a season average hides.
+6. For pitchers who changed roles, labeled each game as a start (50+ pitches) or relief outing and compared relief to relief, since relievers usually throw harder in short outings. These labels track long vs. short outings, not official starts, and closely match Baseball Reference's start counts.
 
 On the bar charts, **crimson marks the season affected by injury.**
 
@@ -98,22 +99,69 @@ Miller's season averages look flat, but both injuries show up clearly *within* a
 ![Miller velocity by start](bryce-miller-analysis/bmiller_velo_by_start.png)
 ![Miller whiff rate](bryce-miller-analysis/bmiller_whiffrate_by_season.png)
 
-### Comparing the three
+### Matt Brash (Tommy John surgery 2024, lat injuries 2026)
 
-All three had arm or core injuries, with different outcomes:
+Brash is a reliever whose main pitch is his slider (about half of all pitches), so his analysis covers the slider as well as the four-seamer.
+
+| Season | Slider velocity (mph) | Slider spin (rpm) | Slider whiff rate | Overall whiff rate | Arm angle (°) |
+|---|---|---|---|---|---|
+| 2022 | 86.8 | 2883 | 40.1% | 29.6% | 29.9 |
+| 2023 | 88.8 | 2825 | 46.0% | 35.3% | 31.4 |
+| 2025 | 86.0 | 2951 | 34.1% | 29.5% | 29.9 |
+| 2026 | 86.8 | 2922 | 37.1% | 30.1% | 30.4 |
+
+- **He rebuilt his arsenal after surgery.** His four-seamer went from 33.7% of pitches in 2023 to 5.0% in 2025, replaced by a sinker (3.0% → 21.8%) and a new changeup (0.1% → 11.9%), while the slider rose to about 60%.
+- **His slider got slower but spun more.** Velocity fell from 88.8 to 86.0 mph while spin rose from 2825 to 2951 rpm, yet its whiff rate dropped from an elite 46.0% to 34.1%. More spin did not make up for the lost velocity.
+- **His slider slowed through the second half of 2023**, before the elbow injury that led to Tommy John surgery, similar to Cole's late-2023 velocity slide.
+- **His four-seam velocity faded through his 2025 return season**, from about 97 to 94 mph.
+- **His arm angle stayed at about 30°** through surgery. It is a much lower, closer-to-sidearm slot than the other pitchers.
+- **2026 is a very small sample.** Lat injuries limited him to about six weeks (263 pitches, 62 slider swings). His 0.54 ERA that season (via Baseball Reference) came over too few innings to read much into.
+- **Role note:** his first few appearances in April 2022 were starts, and they show up as clearly slower velocity on the by-start charts.
+
+![Brash pitch mix](matt-brash-analysis/mbrash_pitch_mix.png)
+![Brash four-seam velocity by start](matt-brash-analysis/mbrash_velo_by_start.png)
+![Brash slider whiff rate](matt-brash-analysis/mbrash_sliderswhiffrate_by_season.png)
+
+### Aaron Ashby (forearm and shoulder IL stints 2022, shoulder surgery 2023; starter → reliever)
+
+Ashby is a lefty whose main pitch is his sinker (he rarely throws a four-seamer), so his analysis uses the sinker. He went from mostly starting in 2022 (19 starts) to full-time relief by 2026 (75 games), so I compared his relief outings across seasons.
+
+| Season | Role (outings: relief / 50+ pitches) | Sinker velocity, all (mph) | Sinker velocity, relief only (mph) | Arm angle (°) | Whiff rate, all | Whiff rate, relief only |
+|---|---|---|---|---|---|---|
+| 2021 | 10 / 3 | 96.5 | 96.7 | 49.2 | 29.5% | 32.2% |
+| 2022 | 7 / 20 | 95.7 | 95.6 | 47.0 | 28.1% | 24.8% |
+| 2024 | 12 / 2 | 96.2 | 97.2 | 48.1 | 25.5% | 27.9% |
+| 2025 | 41 / 2 | 97.5 | 97.4 | 50.1 | 24.8% | 23.7% |
+| 2026 | 75 / 0 | 97.7 | 97.7 | 54.4 | 30.1% | 30.1% |
+
+- **He threw about 2 mph harder after surgery, even comparing relief to relief** (95.6 in 2022 vs. 97.7 in 2026), so the gain is not only from moving to the bullpen. Every pitch got faster, including his changeup (+2.8 mph) and curveball (+4.0 mph).
+- **2022 looks like a season pitched hurt.** He had IL stints for left forearm (June) and left shoulder (August) inflammation, per news reports. That year he threw no harder in relief than as a starter, his velocity fell through the season in both roles, and his relief whiff rate dropped from 32.2% to 24.8%.
+- **His arm slot rose steadily after surgery**, from 47.0° in 2022 to 54.4° in 2026, with a higher, more central release point: the biggest arm angle change of any pitcher here, and the opposite direction from Cole.
+- **He rebuilt around the sinker.** It went from about a third of his pitches to about half, his curveball replaced his slider as his main breaking ball, and his changeup was cut roughly in half. Relievers often simplify their arsenal, so some of this reflects the role change, not only the injury.
+- **Whiffs did not follow velocity.** He threw harder in 2024–25 but missed fewer bats, likely because sinkers are built for weak contact rather than whiffs. His whiff rate rebounded to 30.1% in 2026, the same year his arm angle peaked.
+
+![Ashby sinker velocity by season](aaron-ashby-analysis/ashby_sinker_velo_by_season.png)
+![Ashby sinker velocity by date, start vs. relief](aaron-ashby-analysis/ashby_sinker_velo_by_start.png)
+![Ashby relief whiff rate](aaron-ashby-analysis/ashby_whiffrate_relief_by_season.png)
+
+### Comparing the pitchers
+
+All five had arm, shoulder, or core injuries, with different outcomes:
 
 - **Cole** got his velocity back but kept losing spin, arm angle, and swing-and-misses.
 - **Skubal** came back better on nearly every measure.
 - **Miller** lost velocity *while pitching hurt*, and his whiffs did not fully recover even when his velocity did.
+- **Brash** lost velocity on both main pitches and rebuilt his arsenal; his slider spun more but missed far fewer bats.
+- **Ashby** came back throwing harder, even in the same role, with a higher arm slot; his 2022 numbers suggest he was pitching hurt before surgery.
 
-Two takeaways so far: **velocity alone is not a reliable sign that a pitcher is fully recovered**, and **season averages can hide an injury** that a by-start or by-month view makes obvious.
+Takeaways so far: **no single number (velocity or spin) is a reliable sign that a pitcher is fully recovered**, and **season averages can hide an injury** that a by-start or by-month view makes obvious. Cole and Brash also both showed velocity declining during the season before their elbow injuries, and Ashby's fell during 2022 before his shoulder surgery. **Role matters too:** comparing starts with relief appearances can make a pitcher look healthier or weaker than he is.
 
 ## Limitations
 
-- **Partial seasons:** Cole's 2024 and 2026, Skubal's 2022, 2023, and 2026, and Miller's 2023 (rookie debut in May), 2025, and 2026 have fewer pitches. Cole has no 2025 data (Tommy John surgery).
-- **Missing labels:** 42 of Cole's pitches, 32 of Skubal's, and 11 of Miller's have no pitch type. Cole's and Skubal's come mostly from one-game tracking gaps (Cole: June 16, 2026; Skubal: August 18, 2024); Miller's are all automatic balls/strikes from pitch clock violations. These are under 0.5% of pitches and are left out of pitch mix.
-- **Small samples:** pitch types thrown only a handful of times in a season (for example Skubal's cutter, knuckle curve, and splitter, and Miller's curveball) are excluded from pitch mix and not compared. Miller's 3 pitchouts are also excluded.
-- **Age is a confounder.** Cole was in his early-to-mid 30s, while Skubal and Miller were in their mid-to-late 20s, so some differences may reflect age, not injury.
+- **Partial seasons:** Cole's 2024 and 2026, Skubal's 2022, 2023, and 2026, and Miller's 2023 (rookie debut in May), 2025, and 2026 have fewer pitches. Cole has no 2025 data and Brash has no 2024 data (Tommy John surgery); Ashby has no 2023 data (shoulder surgery). Brash's 2026 is especially small.
+- **Missing labels:** 42 of Cole's pitches, 32 of Skubal's, 11 of Miller's, 13 of Brash's, and 4 of Ashby's have no pitch type. Cole's and Skubal's come mostly from one-game tracking gaps (Cole: June 16, 2026; Skubal: August 18, 2024); Miller's, Brash's, and Ashby's are all automatic balls/strikes from pitch clock violations. All are under 0.5% of pitches and are left out of pitch mix.
+- **Small samples:** pitch types thrown only a handful of times in a season (for example Skubal's cutter, knuckle curve, and splitter, and Miller's curveball) are excluded from pitch mix and not compared. After surgery Brash threw only 41 (2025) and 16 (2026) four-seamers, so his four-seam velocity and spin for those years are unreliable; his slider numbers are the ones to trust. Ashby's relief samples in 2021, 2022, and 2024 are small (94–142 sinkers, 105–152 swings). Miller's 3 pitchouts are also excluded.
+- **Age is a confounder.** Cole was in his early-to-mid 30s, while Skubal, Miller, Brash, and Ashby were in their mid-to-late 20s, so some differences may reflect age, not injury.
 - **Injury details come from news reports**, not from the data. Dates of when a player was pitching hurt (for example Miller's lat issue) are approximate.
 - **This shows what changed, not why.**
 
@@ -123,6 +171,8 @@ Two takeaways so far: **velocity alone is not a reliable sign that a pitcher is 
 gerrit-cole-analysis/     notebook + charts
 tarik-skubal-analysis/    notebook + charts
 bryce-miller-analysis/    notebook + charts
+matt-brash-analysis/      notebook + charts
+aaron-ashby-analysis/     notebook + charts
 ```
 
 ## Tools
