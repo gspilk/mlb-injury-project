@@ -2,7 +2,7 @@
 
 **Question:** How do MLB players' Statcast metrics change before and after an injury, and does getting velocity back mean a player is fully back?
 
-**Status:** In progress. All six pitcher case studies are complete (Gerrit Cole, Tarik Skubal, Bryce Miller, Matt Brash, Aaron Ashby, Garrett Crochet). Next: Shohei Ohtani (pitching and hitting), then hitters.
+**Status:** In progress. Seven pitcher case studies are complete (Gerrit Cole, Tarik Skubal, Bryce Miller, Matt Brash, Aaron Ashby, Garrett Crochet, and Shohei Ohtani's pitching). Next: Ohtani's hitting, then the other hitters.
 
 ## Data
 
@@ -177,9 +177,36 @@ Crochet pitched in relief through 2023, then moved to the rotation in 2024 and b
 ![Crochet arm angle by date, start vs. relief](garrett-crochet-analysis/crochet_armangle_by_start.png)
 ![Crochet pitch mix](garrett-crochet-analysis/crochet_pitch_mix.png)
 
+### Shohei Ohtani — pitching (elbow sprain and Tommy John surgery 2018, forearm strain 2020, elbow ligament tear and surgery 2023)
+
+Ohtani pitched in 2018, briefly in 2020, fully in 2021–2023, and returned in 2025 after missing 2024 (he hit all those years; his hitting is analyzed separately). He was always a starter, but in 2025 he came back with short outings that gradually got longer, so I labeled each game as a full start (50+ pitches) or a short outing.
+
+| Season | Outings (full / short) | Four-seam velocity (mph) | Four-seam spin (rpm) | Arm angle (°) | Whiff rate |
+|---|---|---|---|---|---|
+| 2018 | 9 / 1 | 96.7 | 2164 | n/a | 34.1% |
+| 2020 | 1 / 1 | 93.8 | 2155 | 44.6 | 16.0% |
+| 2021 | 22 / 1 | 95.6 | 2218 | 45.4 | 26.8% |
+| 2022 | 28 / 0 | 97.3 | 2218 | 39.4 | 30.8% |
+| 2023 | 21 / 2 | 96.8 | 2259 | 36.4 | 27.7% |
+| 2025 | 8 / 6 | 98.4 | 2467 | 34.1 | 28.3% |
+| 2026 | 14 / 0 | 98.1 | 2488 | 32.4 | 28.5% |
+
+- **Both elbow injuries came after in-season velocity declines.** In 2018 his four-seamer fell from about 98 to about 95 mph between April and June, before his elbow sprain. In 2023 it slid from about 98 to about 95 over the summer, and in his final outing before the ligament tear it averaged 92.8 mph. His arm angle in that last 2023 game was also about 41°, well above his usual 37° that season (one game, so a detail rather than a conclusion).
+- **He came back from the two surgeries very differently.** After the first (2018), he returned slower in 2021 (95.6) and took two seasons to build back to 97.3. After the second (2023), he returned throwing the hardest of his career: 98.6 mph in his full starts in 2025 and 98.1 in 2026.
+- **The 2025 gain was not a short-outing effect.** Unlike Ashby, his full starts in 2025 (98.6) were faster than his short outings (97.9), and 2026, all full starts, stayed at 98.1.
+- **Nearly every pitch got faster after the second surgery**, including his cutter (89.5 → 93.9), slider (85.3 → 88.1), and splitter (88.2 → 90.3).
+- **His fastball spin rose about 200 rpm** (about 2260 → 2470–2490), and spin per mph rose too (about 23.3 → 25.1–25.4), so his fastball spins more for its speed, the opposite of Cole.
+- **His arm angle dropped every season**, from 45.4° (2021) to 32.4° (2026), with a lower release point: a steady change in delivery rather than a sudden drop at either surgery.
+- **His pitch mix reshuffled.** The splitter fell from 22.4% of pitches (2018) to 5.8% (2023) and 4.6% (2025); the sweeper peaked at 37.4% in 2022; after the second surgery he leaned on the four-seamer again (45.1% in 2026).
+- **His whiff rate did not follow his fastball.** Despite his best-ever velocity and spin, his whiff rate after the second surgery (about 28%) stayed below 2018 (34.1%) and 2022 (30.8%). One possible factor is the much smaller share of splitters, usually a swing-and-miss pitch, though the data cannot show cause.
+
+![Ohtani four-seam velocity by date, full starts vs. short outings](shohei-ohtani-analysis/pitching_analysis/ohtani_ff_velo_by_start.png)
+![Ohtani four-seam spin rate](shohei-ohtani-analysis/pitching_analysis/ohtani_ff_spinrate_by_season.png)
+![Ohtani pitch mix](shohei-ohtani-analysis/pitching_analysis/ohtani_pitch_mix.png)
+
 ### Comparing the pitchers
 
-All six had arm, shoulder, or core injuries, with different outcomes:
+All seven had arm, shoulder, or core injuries, with different outcomes:
 
 - **Cole** got his velocity back but kept losing spin, arm angle, and swing-and-misses.
 - **Skubal** came back better on nearly every measure.
@@ -187,15 +214,17 @@ All six had arm, shoulder, or core injuries, with different outcomes:
 - **Brash** lost velocity on both main pitches and rebuilt his arsenal; his slider spun more but missed far fewer bats.
 - **Ashby** came back throwing harder, even in the same role, with a higher arm slot; his 2022 numbers suggest he was pitching hurt before surgery.
 - **Crochet** thrived after moving from relief to the rotation; before his 2026 shoulder injury his velocity held steady once compared month to month, but his whiff rate fell.
+- **Ohtani** came back from his second elbow surgery with his best-ever velocity and spin, but his whiff rate stayed below his best seasons.
 
-Takeaways so far: **no single number (velocity or spin) is a reliable sign that a pitcher is fully recovered**, and **season averages can hide an injury** that a by-start or by-month view makes obvious. Cole and Brash also both showed velocity declining during the season before their elbow injuries, and Ashby's fell during 2022 before his shoulder surgery. **Context matters too:** comparing starts with relief appearances, or April with a full season, can make a pitcher look healthier or weaker than he is. Ashby and Crochet also show opposite role changes: the reliever simplified his arsenal, the new starter expanded his.
+Takeaways so far: **no single number (velocity or spin) is a reliable sign that a pitcher is fully recovered**, and **season averages can hide an injury** that a by-start or by-month view makes obvious. Cole and Brash also both showed velocity declining during the season before their elbow injuries, Ashby's fell during 2022 before his shoulder surgery, and Ohtani's fell before both of his elbow injuries. A steady in-season velocity decline looks like a pattern worth watching, though Crochet shows it does not always appear. Better fastball traits also did not guarantee more swings and misses (Cole, Ohtani). **Context matters too:** comparing starts with relief appearances, or April with a full season, can make a pitcher look healthier or weaker than he is. Ashby and Crochet also show opposite role changes: the reliever simplified his arsenal, the new starter expanded his.
 
 ## Limitations
 
-- **Partial seasons:** Cole's 2024 and 2026, Skubal's 2022, 2023, and 2026, and Miller's 2023 (rookie debut in May), 2025, and 2026 have fewer pitches. Cole has no 2025 data and Brash has no 2024 data (Tommy John surgery); Ashby has no 2023 data (shoulder surgery); Crochet has no 2022 data (Tommy John surgery). Crochet's 2020 (85 pitches) and 2023 (292) are small, and his 2026 covers April only. Brash's 2026 is especially small.
-- **Missing labels:** 42 of Cole's pitches, 32 of Skubal's, 11 of Miller's, 13 of Brash's, 4 of Ashby's, and 6 of Crochet's have no pitch type. Cole's and Skubal's come mostly from one-game tracking gaps (Cole: June 16, 2026; Skubal: August 18, 2024); Miller's, Brash's, and Ashby's are all automatic balls/strikes from pitch clock violations; Crochet's have not been traced. All are under 0.5% of pitches and are left out of pitch mix.
-- **Small samples:** pitch types thrown only a handful of times in a season (for example Skubal's cutter, knuckle curve, and splitter, and Miller's curveball) are excluded from pitch mix and not compared. After surgery Brash threw only 41 (2025) and 16 (2026) four-seamers, so his four-seam velocity and spin for those years are unreliable; his slider numbers are the ones to trust. Ashby's relief samples in 2021, 2022, and 2024 are small (94–142 sinkers, 105–152 swings). Crochet's 35 sliders (all 2020–23, likely early versions of his sweeper), 5 splitters, and 1 unclassified pitch are excluded from his pitch mix. Miller's 3 pitchouts are also excluded.
-- **Age is a confounder.** Cole was in his early-to-mid 30s, while Skubal, Miller, Brash, Ashby, and Crochet were in their mid-to-late 20s, so some differences may reflect age, not injury.
+- **Partial seasons:** Cole's 2024 and 2026, Skubal's 2022, 2023, and 2026, and Miller's 2023 (rookie debut in May), 2025, and 2026 have fewer pitches. Cole has no 2025 data and Brash has no 2024 data (Tommy John surgery); Ashby has no 2023 data (shoulder surgery); Crochet has no 2022 data (Tommy John surgery). Crochet's 2020 (85 pitches) and 2023 (292) are small, and his 2026 covers April only. Ohtani did not pitch in 2019 or 2024; his 2020 is two outings (80 pitches, 25 swings), and his 2026 includes 14 starts. Brash's 2026 is especially small.
+- **Missing labels:** 42 of Cole's pitches, 32 of Skubal's, 11 of Miller's, 13 of Brash's, 4 of Ashby's, 6 of Crochet's, and 9 of Ohtani's have no pitch type. Cole's and Skubal's come mostly from one-game tracking gaps (Cole: June 16, 2026; Skubal: August 18, 2024); Miller's, Brash's, and Ashby's are all automatic balls/strikes from pitch clock violations; Crochet's and Ohtani's have not been traced. All are under 0.5% of pitches and are left out of pitch mix.
+- **Small samples:** pitch types thrown only a handful of times in a season (for example Skubal's cutter, knuckle curve, and splitter, and Miller's curveball) are excluded from pitch mix and not compared. After surgery Brash threw only 41 (2025) and 16 (2026) four-seamers, so his four-seam velocity and spin for those years are unreliable; his slider numbers are the ones to trust. Ashby's relief samples in 2021, 2022, and 2024 are small (94–142 sinkers, 105–152 swings). Crochet's 35 sliders (all 2020–23, likely early versions of his sweeper), 5 splitters, and 1 unclassified pitch are excluded from his pitch mix. Miller's 3 pitchouts and Ohtani's single slow curve are also excluded.
+- **Statcast arm angle is not available for 2018**, so Ohtani's arm angle starts in 2020.
+- **Age is a confounder.** Cole was in his early-to-mid 30s, while Skubal, Miller, Brash, Ashby, and Crochet were in their mid-to-late 20s and Ohtani was 23–31, so some differences may reflect age, not injury.
 - **Injury details come from news reports**, not from the data. Dates of when a player was pitching hurt (for example Miller's lat issue) are approximate.
 - **This shows what changed, not why.**
 
@@ -208,6 +237,7 @@ bryce-miller-analysis/    notebook + charts
 matt-brash-analysis/      notebook + charts
 aaron-ashby-analysis/     notebook + charts
 garrett-crochet-analysis/ notebook + charts
+shohei-ohtani-analysis/   pitching_analysis/ (notebook + charts), batting_analysis/ (to come)
 ```
 
 ## Tools
