@@ -2,11 +2,11 @@
 
 **Question:** How do MLB players' Statcast metrics change before and after an injury, and does getting velocity back mean a player is fully back?
 
-**Status:** In progress. Seven pitcher case studies are complete (Gerrit Cole, Tarik Skubal, Bryce Miller, Matt Brash, Aaron Ashby, Garrett Crochet, and Shohei Ohtani's pitching). Next: Ohtani's hitting, then the other hitters.
+**Status:** In progress. Seven pitcher case studies are complete (Gerrit Cole, Tarik Skubal, Bryce Miller, Matt Brash, Aaron Ashby, Garrett Crochet, and Shohei Ohtani's pitching), plus the first hitter, Shohei Ohtani. Next: more hitters (Ronald Acuña Jr., Mike Trout, Yordan Alvarez, Bryce Harper, Cal Raleigh).
 
 ## Data
 
-Pitch-level data from [Baseball Savant](https://baseballsavant.mlb.com/) Statcast Search, downloaded as CSV (about 3,000–14,000 pitches per pitcher). Raw CSVs are not included in this repo.
+Pitch-level data from [Baseball Savant](https://baseballsavant.mlb.com/) Statcast Search, downloaded as CSV (about 3,000–14,000 pitches per pitcher; about 19,800 pitches for Ohtani as a hitter). Raw CSVs are not included in this repo.
 
 Data: Baseball Savant / MLB Statcast. This project is non-commercial.
 
@@ -177,9 +177,9 @@ Crochet pitched in relief through 2023, then moved to the rotation in 2024 and b
 ![Crochet arm angle by date, start vs. relief](garrett-crochet-analysis/crochet_armangle_by_start.png)
 ![Crochet pitch mix](garrett-crochet-analysis/crochet_pitch_mix.png)
 
-### Shohei Ohtani — pitching (elbow sprain and Tommy John surgery 2018, forearm strain 2020, elbow ligament tear and surgery 2023)
+### Shohei Ohtani — pitching (elbow sprain and Tommy John surgery 2018, forearm strain 2020, elbow ligament tear and surgery 2023, knee and biceps injuries 2026)
 
-Ohtani pitched in 2018, briefly in 2020, fully in 2021–2023, and returned in 2025 after missing 2024 (he hit all those years; his hitting is analyzed separately). He was always a starter, but in 2025 he came back with short outings that gradually got longer, so I labeled each game as a full start (50+ pitches) or a short outing.
+Ohtani pitched in 2018, briefly in 2020, fully in 2021–2023, and returned in 2025 after missing 2024 (he hit all those years; his hitting is analyzed [below](#shohei-ohtani--hitting)). His 2026 pitching season ended after his July 3 start because of left knee inflammation (since June 11) and a right biceps issue. He was always a starter, but in 2025 he came back with short outings that gradually got longer, so I labeled each game as a full start (50+ pitches) or a short outing.
 
 | Season | Outings (full / short) | Four-seam velocity (mph) | Four-seam spin (rpm) | Arm angle (°) | Whiff rate |
 |---|---|---|---|---|---|
@@ -193,7 +193,8 @@ Ohtani pitched in 2018, briefly in 2020, fully in 2021–2023, and returned in 2
 
 - **Both elbow injuries came after in-season velocity declines.** In 2018 his four-seamer fell from about 98 to about 95 mph between April and June, before his elbow sprain. In 2023 it slid from about 98 to about 95 over the summer, and in his final outing before the ligament tear it averaged 92.8 mph. His arm angle in that last 2023 game was also about 41°, well above his usual 37° that season (one game, so a detail rather than a conclusion).
 - **He came back from the two surgeries very differently.** After the first (2018), he returned slower in 2021 (95.6) and took two seasons to build back to 97.3. After the second (2023), he returned throwing the hardest of his career: 98.6 mph in his full starts in 2025 and 98.1 in 2026.
-- **The 2025 gain was not a short-outing effect.** Unlike Ashby, his full starts in 2025 (98.6) were faster than his short outings (97.9), and 2026, all full starts, stayed at 98.1.
+- **His 2026 injuries did not show up in his fastball.** Unlike before his elbow injuries, his four-seamer stayed around 97–99.8 mph by start through his final outing on July 3. These injuries were to his knee and biceps, not his elbow, and the data does not show how they affected his pitching.
+- **The 2025 gain was not a short-outing effect.** Unlike Ashby, his full starts in 2025 (98.6) were faster than his short outings (97.9), and 2026, all full starts, stayed at 98.1 (through July 3).
 - **Nearly every pitch got faster after the second surgery**, including his cutter (89.5 → 93.9), slider (85.3 → 88.1), and splitter (88.2 → 90.3).
 - **His fastball spin rose about 200 rpm** (about 2260 → 2470–2490), and spin per mph rose too (about 23.3 → 25.1–25.4), so his fastball spins more for its speed, the opposite of Cole.
 - **His arm angle dropped every season**, from 45.4° (2021) to 32.4° (2026), with a lower release point: a steady change in delivery rather than a sudden drop at either surgery.
@@ -214,17 +215,57 @@ All seven had arm, shoulder, or core injuries, with different outcomes:
 - **Brash** lost velocity on both main pitches and rebuilt his arsenal; his slider spun more but missed far fewer bats.
 - **Ashby** came back throwing harder, even in the same role, with a higher arm slot; his 2022 numbers suggest he was pitching hurt before surgery.
 - **Crochet** thrived after moving from relief to the rotation; before his 2026 shoulder injury his velocity held steady once compared month to month, but his whiff rate fell.
-- **Ohtani** came back from his second elbow surgery with his best-ever velocity and spin, but his whiff rate stayed below his best seasons.
+- **Ohtani** came back from his second elbow surgery with his best-ever velocity and spin, but his whiff rate stayed below his best seasons; his 2026 season ended early with knee and biceps injuries.
 
-Takeaways so far: **no single number (velocity or spin) is a reliable sign that a pitcher is fully recovered**, and **season averages can hide an injury** that a by-start or by-month view makes obvious. Cole and Brash also both showed velocity declining during the season before their elbow injuries, Ashby's fell during 2022 before his shoulder surgery, and Ohtani's fell before both of his elbow injuries. A steady in-season velocity decline looks like a pattern worth watching, though Crochet shows it does not always appear. Better fastball traits also did not guarantee more swings and misses (Cole, Ohtani). **Context matters too:** comparing starts with relief appearances, or April with a full season, can make a pitcher look healthier or weaker than he is. Ashby and Crochet also show opposite role changes: the reliever simplified his arsenal, the new starter expanded his.
+Takeaways so far: **no single number (velocity or spin) is a reliable sign that a pitcher is fully recovered**, and **season averages can hide an injury** that a by-start or by-month view makes obvious. Cole and Brash also both showed velocity declining during the season before their elbow injuries, Ashby's fell during 2022 before his shoulder surgery, and Ohtani's fell before both of his elbow injuries (but not before his 2026 knee and biceps injuries). A steady in-season velocity decline looks like a pattern worth watching, though Crochet shows it does not always appear. Better fastball traits also did not guarantee more swings and misses (Cole, Ohtani). **Context matters too:** comparing starts with relief appearances, or April with a full season, can make a pitcher look healthier or weaker than he is. Ashby and Crochet also show opposite role changes: the reliever simplified his arsenal, the new starter expanded his.
+
+## Hitters
+
+For hitters, the method changes in a few ways:
+
+- **Different rows for different stats.** Exit velocity, launch angle, hard-hit rate (95+ mph), barrel rate, and batted-ball type use only balls in play. Whiff rate uses all swings, chase rate uses swings on pitches outside the strike zone (Statcast zones 11–14), and bat speed uses only swings Statcast tracked (2023 onward).
+- **The pitch columns describe the pitcher he faced**, not the hitter, so they are used only to group (pitch type faced, pitcher's throwing hand).
+- **Regular season only.** All of Ohtani's hitting data is regular season.
+
+### Shohei Ohtani — hitting
+
+Ohtani hit in every season from 2018 to 2026, including 2019 and 2024, when he did not pitch. Crimson on the charts marks seasons with an injury (2018, 2020, 2023, 2026).
+
+| Season | Exit velocity (mph) | Launch angle (°) | Hard-hit rate | Barrel rate | Home runs | Batted balls |
+|---|---|---|---|---|---|---|
+| 2018 | 92.6 | 12.3 | 51.1% | 16.0% | 22 | 225 |
+| 2019 | 92.8 | 6.7 | 47.1% | 12.2% | 18 | 278 |
+| 2020 | 89.1 | 9.2 | 42.7% | 10.7% | 7 | 103 |
+| 2021 | 92.9 | 16.3 | 53.4% | 22.3% | 46 | 348 |
+| 2022 | 92.7 | 11.7 | 49.8% | 16.8% | 34 | 427 |
+| 2023 | 94.4 | 13.2 | 54.1% | 19.6% | 44 | 356 |
+| 2024 | 95.7 | 16.0 | 60.1% | 21.5% | 54 | 479 |
+| 2025 | 94.9 | 14.9 | 58.7% | 23.5% | 55 | 425 |
+| 2026 | 93.3 | 12.3 | 52.1% | 16.2% | 30 | 372 |
+
+- **His contact peaked in 2024**, his first season as a hitter only after elbow surgery: 95.7 mph exit velocity and a 60.1% hard-hit rate, both career bests. His other hitter-only season, 2019, was nothing like it, so not pitching does not by itself explain 2024.
+- **Barrels, not exit velocity, tracked his home runs.** His exit velocity barely changed from 2021 (92.9 mph, 46 home runs) to 2022 (92.7, 34). His four 44–55 home run seasons all had barrel rates near or above 20%.
+- **In 2019 and 2020 he hit the ball on the ground.** In his first season back from Tommy John surgery, about half his batted balls were grounders (49.6%) and only 18.0% were fly balls, giving a 6.7° launch angle and his lowest barrel rates. In 2021 his fly ball rate nearly doubled (34.6%), and his barrel rate jumped to 22.3%.
+- **His bat held up through his 2023 elbow tear.** His exit velocity was about 97 mph in June and July and still 95.8 in August, the month of the tear, while his fastball velocity as a pitcher was falling. The elbow injury showed up on the mound, not at the plate.
+- **After his June 2026 knee injury, he missed more but hit just as hard.** Compared with before June 11, his exit velocity (93.4 → 93.3 mph), hard-hit rate (52.5% → 51.8%), and chase rate (29.5% → 30.6%) barely changed, but his whiff rate rose from 24.9% to 32.3%. The rise came against fastballs (18.4% → 26.1%) and breaking balls (30.6% → 38.7%), not offspeed pitches (35.2% → 37.6%).
+- **The extra misses did not come from a slower bat.** His bat speed was 72.9 mph before June 11 and 73.2 after. Across seasons, though, it declined every year (75.5 in 2023, 74.7, 74.0, 73.0 in 2026) while his swing length stayed about 7.8 feet, which fits aging more than any one injury.
+- **Left-handed pitchers lowered his contact, not his contact rate.** Against lefties his exit velocity was 2–6 mph lower every season, but his whiff rate showed no consistent difference. He also faces more lefties now (about 28% of batted balls in 2018, about 35–40% since 2021).
+- **His power years came with more misses on breaking balls.** His breaking-ball whiff rate was highest in 2021 (39.2%) and 2025 (40.9%), two of his biggest home run seasons. Against offspeed pitches he improved from 43.6% whiffs as a rookie to 26.8% in 2024.
+- **No sign that pitching hurt his hitting the same day.** In his two-way seasons, he hit the ball just as hard on days he pitched (93.7 mph vs. 93.3) and whiffed less (24.4% vs. 30.0%). That may reflect facing more starters and fewer relievers on those days, and the sample is small (234 batted balls; in 2018 he rarely batted when he pitched). Whether hitting helps his pitching cannot be tested cleanly, since after 2018 he almost never pitched without also hitting.
+
+![Ohtani exit velocity by season](shohei-ohtani-analysis/batting_analysis/ohtani_exit_velo_by_season.png)
+![Ohtani exit velocity by month in 2023 and 2026](shohei-ohtani-analysis/batting_analysis/ohtani_exit_velo_by_month.png)
+![Ohtani hard-hit rate by season](shohei-ohtani-analysis/batting_analysis/ohtani_hardhit_by_season.png)
+![Ohtani barrel rate by season](shohei-ohtani-analysis/batting_analysis/ohtani_barrel_by_season.png)
 
 ## Limitations
 
-- **Partial seasons:** Cole's 2024 and 2026, Skubal's 2022, 2023, and 2026, and Miller's 2023 (rookie debut in May), 2025, and 2026 have fewer pitches. Cole has no 2025 data and Brash has no 2024 data (Tommy John surgery); Ashby has no 2023 data (shoulder surgery); Crochet has no 2022 data (Tommy John surgery). Crochet's 2020 (85 pitches) and 2023 (292) are small, and his 2026 covers April only. Ohtani did not pitch in 2019 or 2024; his 2020 is two outings (80 pitches, 25 swings), and his 2026 includes 14 starts. Brash's 2026 is especially small.
+- **Partial seasons:** Cole's 2024 and 2026, Skubal's 2022, 2023, and 2026, and Miller's 2023 (rookie debut in May), 2025, and 2026 have fewer pitches. Cole has no 2025 data and Brash has no 2024 data (Tommy John surgery); Ashby has no 2023 data (shoulder surgery); Crochet has no 2022 data (Tommy John surgery). Crochet's 2020 (85 pitches) and 2023 (292) are small, and his 2026 covers April only. Ohtani did not pitch in 2019 or 2024; his 2020 is two outings (80 pitches, 25 swings), and his 2026 pitching ended July 3 after 14 starts. As a hitter, his 2018 (part-time), 2019 (started late after surgery), 2020 (60-game season), 2023 (ended early), and 2026 (injured list in September) are partial. Brash's 2026 is especially small.
 - **Missing labels:** 42 of Cole's pitches, 32 of Skubal's, 11 of Miller's, 13 of Brash's, 4 of Ashby's, 6 of Crochet's, and 9 of Ohtani's have no pitch type. Cole's and Skubal's come mostly from one-game tracking gaps (Cole: June 16, 2026; Skubal: August 18, 2024); Miller's, Brash's, and Ashby's are all automatic balls/strikes from pitch clock violations; Crochet's and Ohtani's have not been traced. All are under 0.5% of pitches and are left out of pitch mix.
 - **Small samples:** pitch types thrown only a handful of times in a season (for example Skubal's cutter, knuckle curve, and splitter, and Miller's curveball) are excluded from pitch mix and not compared. After surgery Brash threw only 41 (2025) and 16 (2026) four-seamers, so his four-seam velocity and spin for those years are unreliable; his slider numbers are the ones to trust. Ashby's relief samples in 2021, 2022, and 2024 are small (94–142 sinkers, 105–152 swings). Crochet's 35 sliders (all 2020–23, likely early versions of his sweeper), 5 splitters, and 1 unclassified pitch are excluded from his pitch mix. Miller's 3 pitchouts and Ohtani's single slow curve are also excluded.
-- **Statcast arm angle is not available for 2018**, so Ohtani's arm angle starts in 2020.
-- **Age is a confounder.** Cole was in his early-to-mid 30s, while Skubal, Miller, Brash, Ashby, and Crochet were in their mid-to-late 20s and Ohtani was 23–31, so some differences may reflect age, not injury.
+- **Statcast arm angle is not available for 2018**, so Ohtani's arm angle starts in 2020. Bat tracking starts partway through 2023 (355 swings), and my bat speed averages include bunts and checked swings that Baseball Savant's leaderboards filter out, so they run slightly lower than official numbers.
+- **Monthly hitting samples are small** (about 50–80 batted balls), so month-to-month changes of 1–2 mph can be noise. Months with fewer than 20 batted balls are left off the chart. Ohtani's batted balls against lefties in 2018–2020 (29–67 per season) are also small.
+- **Age is a confounder.** Cole was in his early-to-mid 30s, while Skubal, Miller, Brash, Ashby, and Crochet were in their mid-to-late 20s and Ohtani was 23–32, so some differences may reflect age, not injury.
 - **Injury details come from news reports**, not from the data. Dates of when a player was pitching hurt (for example Miller's lat issue) are approximate.
 - **This shows what changed, not why.**
 
@@ -237,7 +278,7 @@ bryce-miller-analysis/    notebook + charts
 matt-brash-analysis/      notebook + charts
 aaron-ashby-analysis/     notebook + charts
 garrett-crochet-analysis/ notebook + charts
-shohei-ohtani-analysis/   pitching_analysis/ (notebook + charts), batting_analysis/ (to come)
+shohei-ohtani-analysis/   pitching_analysis/ and batting_analysis/ (notebook + charts each)
 ```
 
 ## Tools
