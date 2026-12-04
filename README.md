@@ -256,7 +256,7 @@ Ohtani hit in every season from 2018 to 2026, including 2019 and 2024, when he d
 ![Ohtani exit velocity by season](shohei-ohtani-analysis/batting_analysis/ohtani_exit_velo_by_season.png)
 ![Ohtani exit velocity by month in 2023 and 2026](shohei-ohtani-analysis/batting_analysis/ohtani_exit_velo_by_month.png)
 ![Ohtani hard-hit rate by season](shohei-ohtani-analysis/batting_analysis/ohtani_hardhit_by_season.png)
-![Ohtani barrel rate by season](shohei-ohtani-analysis/batting_analysis/ohtani_barrel_by_season.png)
+![Ohtani barrel rate by season](shohei-ohtani-analysis/batting_analysis/ohtani_barrelrate_by_season.png)
 
 ## Limitations
 
