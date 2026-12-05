@@ -2,11 +2,11 @@
 
 **Question:** How do MLB players' Statcast metrics change before and after an injury, and does getting velocity back mean a player is fully back?
 
-**Status:** In progress. Seven pitcher case studies are complete (Gerrit Cole, Tarik Skubal, Bryce Miller, Matt Brash, Aaron Ashby, Garrett Crochet, and Shohei Ohtani's pitching), plus the first hitter, Shohei Ohtani. Next: more hitters (Ronald Acuña Jr., Mike Trout, Yordan Alvarez, Bryce Harper, Cal Raleigh).
+**Status:** In progress. Seven pitcher case studies are complete (Gerrit Cole, Tarik Skubal, Bryce Miller, Matt Brash, Aaron Ashby, Garrett Crochet, and Shohei Ohtani's pitching), plus two hitters, Shohei Ohtani and Ronald Acuña Jr. Next: more hitters (Mike Trout, Yordan Alvarez, Bryce Harper, Cal Raleigh).
 
 ## Data
 
-Pitch-level data from [Baseball Savant](https://baseballsavant.mlb.com/) Statcast Search, downloaded as CSV (about 3,000–14,000 pitches per pitcher; about 19,800 pitches for Ohtani as a hitter). Raw CSVs are not included in this repo.
+Pitch-level data from [Baseball Savant](https://baseballsavant.mlb.com/) Statcast Search, downloaded as CSV (about 3,000–14,000 pitches per pitcher; about 16,900–19,800 pitches per hitter). Sprint speed comes from Baseball Savant's Sprint Speed leaderboard, downloaded one season at a time. Raw CSVs are not included in this repo.
 
 Data: Baseball Savant / MLB Statcast. This project is non-commercial.
 
@@ -225,7 +225,8 @@ For hitters, the method changes in a few ways:
 
 - **Different rows for different stats.** Exit velocity, launch angle, hard-hit rate (95+ mph), barrel rate, and batted-ball type use only balls in play. Whiff rate uses all swings, chase rate uses swings on pitches outside the strike zone (Statcast zones 11–14), and bat speed uses only swings Statcast tracked (2023 onward).
 - **The pitch columns describe the pitcher he faced**, not the hitter, so they are used only to group (pitch type faced, pitcher's throwing hand).
-- **Regular season only.** All of Ohtani's hitting data is regular season.
+- **Regular season only.** All of the hitting data is regular season.
+- **Sprint speed** (feet per second on a hitter's fastest runs) and home-to-first time come from Baseball Savant's leaderboard. Its sample size is the number of competitive runs in a season.
 
 ### Shohei Ohtani — hitting
 
@@ -258,14 +259,46 @@ Ohtani hit in every season from 2018 to 2026, including 2019 and 2024, when he d
 ![Ohtani hard-hit rate by season](shohei-ohtani-analysis/batting_analysis/ohtani_hardhit_by_season.png)
 ![Ohtani barrel rate by season](shohei-ohtani-analysis/batting_analysis/ohtani_barrelrate_by_season.png)
 
+### Ronald Acuña Jr. — hitting (right ACL tear 2021, left ACL tear 2024, Achilles 2025, two left hamstring strains 2026)
+
+Acuña tore the ACL in his right knee in July 2021 and in his left knee in May 2024; both ended his season. He was limited by an Achilles injury in 2025 and went on the injured list twice with a left hamstring strain in 2026 (the first starting May 3). Only 2019 and 2023 were close to full, healthy seasons. Crimson on the charts marks 2021, 2024, 2025, and 2026.
+
+| Season | Exit velocity (mph) | Launch angle (°) | Hard-hit rate | Barrel rate | Home runs | Whiff rate | Chase rate | Sprint speed (ft/s) |
+|---|---|---|---|---|---|---|---|---|
+| 2018 | 90.8 | 12.9 | 46.6% | 13.4% | 26 | 25.7% | 23.6% | 29.6 |
+| 2019 | 90.6 | 14.1 | 47.4% | 15.0% | 41 | 26.0% | 24.0% | 29.3 |
+| 2020 | 92.3 | 18.1 | 56.0% | 16.0% | 14 | 28.7% | 20.0% | 29.1 |
+| 2021 | 93.8 | 18.2 | 54.8% | 20.3% | 24 | 25.0% | 20.8% | 29.4 |
+| 2022 | 91.2 | 10.8 | 49.7% | 12.8% | 15 | 23.1% | 24.4% | 28.5 |
+| 2023 | 94.7 | 7.4 | 55.2% | 15.3% | 41 | 17.0% | 22.7% | 28.0 |
+| 2024 | 92.2 | 8.6 | 48.2% | 9.4% | 4 | 24.7% | 21.5% | 27.7 |
+| 2025 | 92.7 | 13.4 | 52.5% | 15.7% | 21 | 27.2% | 23.2% | 27.9 |
+| 2026 | 89.6 | 15.7 | 43.5% | 13.0% | 20 | 25.8% | 28.6% | 27.2 |
+
+- **His speed dropped in steps after injuries.** His sprint speed held at 29.1–29.6 ft/s through 2021, fell to 28.5 and 28.0 after the first ACL tear, sat near 27.7–27.9 around the second, and reached a career-low 27.2 in 2026, the year of his hamstring strains. His home-to-first time slowed from 4.10 to 4.47 seconds. Age (20 to 28) also plays a part.
+- **His best power came just before the first ACL tear.** In 2021 he had his highest barrel rate (20.3%) and his fewest ground balls (31.8%).
+- **His first season back from the first ACL tear was much flatter.** In 2022 his ground-ball rate jumped from 31.8% to 47.7%, his launch angle fell from 18.2° to 10.8°, and his barrel rate fell to 12.8%. Ohtani showed the same pattern in his first season back from Tommy John surgery (2019).
+- **2023, his MVP season, was built on contact.** He had his highest exit velocity (94.7 mph) and by far his lowest whiff rate (17.0%), including just 12.3% against fastballs, while still hitting many ground balls (48.8%) and almost no pop-ups (2.7%).
+- **His 2023 and 2025 barrel rates were almost the same (15.3% and 15.7%) for different reasons**: in 2023 he hit the ball harder but lower; in 2025 he hit more fly balls (29.7% vs. 22.4%) with less exit velocity.
+- **2026 was his weakest contact season.** His exit velocity (89.6 mph) and hard-hit rate (43.5%) were career lows, and his chase rate (28.6%) was a career high. By month, he was below his career norm even in his best healthy month (August, 90.6 mph), and few batted balls in June and July line up with his second injured-list stint.
+- **After his first 2026 hamstring injury, he chased more but did not miss more.** His chase rate rose from 25.3% before May 3 to 30.3% after (604 pitches before, 1,271 after), while his whiff rate barely moved (25.6% → 25.9%). That is the opposite of Ohtani's 2026, when his whiff rate rose but his chase rate did not.
+- **His swing slowed and got slightly longer.** His bat speed fell every season from 74.8 mph (2023) to 73.2 (2026), with the biggest drop in the hamstring year, while his swing length rose from 7.3 to 7.5 feet.
+- **Offspeed pitches became a weak spot after the second ACL tear.** His whiff rate against changeups and splitters was 40.4% in 2025 and 31.5% in 2026, compared with about 23–25% in most earlier seasons. Offspeed is his smallest pitch group, so these rates move more from year to year.
+- **His platoon split is not consistent.** As a right-handed hitter he hit left-handed pitchers harder in 2022 and 2023, but softer from 2024 to 2026 (87.3 vs. 90.5 mph in 2026). His samples against lefties are small (18–106 batted balls per season).
+
+![Acuña exit velocity by season](ronald-acuna-jr-analysis/acunajr_exit_velo_by_season.png)
+![Acuña hard-hit rate by season](ronald-acuna-jr-analysis/acunajr_hardhit_by_season.png)
+![Acuña barrel rate by season](ronald-acuna-jr-analysis/acunajr_barrelrate_by_season.png)
+![Acuña sprint speed by season](ronald-acuna-jr-analysis/acunajr_sprint_speed_by_season.png)
+
 ## Limitations
 
-- **Partial seasons:** Cole's 2024 and 2026, Skubal's 2022, 2023, and 2026, and Miller's 2023 (rookie debut in May), 2025, and 2026 have fewer pitches. Cole has no 2025 data and Brash has no 2024 data (Tommy John surgery); Ashby has no 2023 data (shoulder surgery); Crochet has no 2022 data (Tommy John surgery). Crochet's 2020 (85 pitches) and 2023 (292) are small, and his 2026 covers April only. Ohtani did not pitch in 2019 or 2024; his 2020 is two outings (80 pitches, 25 swings), and his 2026 pitching ended July 3 after 14 starts. As a hitter, his 2018 (part-time), 2019 (started late after surgery), 2020 (60-game season), 2023 (ended early), and 2026 (injured list in September) are partial. Brash's 2026 is especially small.
+- **Partial seasons:** Cole's 2024 and 2026, Skubal's 2022, 2023, and 2026, and Miller's 2023 (rookie debut in May), 2025, and 2026 have fewer pitches. Cole has no 2025 data and Brash has no 2024 data (Tommy John surgery); Ashby has no 2023 data (shoulder surgery); Crochet has no 2022 data (Tommy John surgery). Crochet's 2020 (85 pitches) and 2023 (292) are small, and his 2026 covers April only. Ohtani did not pitch in 2019 or 2024; his 2020 is two outings (80 pitches, 25 swings), and his 2026 pitching ended July 3 after 14 starts. As a hitter, his 2018 (part-time), 2019 (started late after surgery), 2020 (60-game season), 2023 (ended early), and 2026 (injured list in September) are partial. Acuña's 2018 (debut in late April), 2020 (60-game season), 2021 and 2024 (ACL tears), 2022 (late start), 2025, and 2026 are partial; 2024 has only 138 batted balls. Brash's 2026 is especially small.
 - **Missing labels:** 42 of Cole's pitches, 32 of Skubal's, 11 of Miller's, 13 of Brash's, 4 of Ashby's, 6 of Crochet's, and 9 of Ohtani's have no pitch type. Cole's and Skubal's come mostly from one-game tracking gaps (Cole: June 16, 2026; Skubal: August 18, 2024); Miller's, Brash's, and Ashby's are all automatic balls/strikes from pitch clock violations; Crochet's and Ohtani's have not been traced. All are under 0.5% of pitches and are left out of pitch mix.
 - **Small samples:** pitch types thrown only a handful of times in a season (for example Skubal's cutter, knuckle curve, and splitter, and Miller's curveball) are excluded from pitch mix and not compared. After surgery Brash threw only 41 (2025) and 16 (2026) four-seamers, so his four-seam velocity and spin for those years are unreliable; his slider numbers are the ones to trust. Ashby's relief samples in 2021, 2022, and 2024 are small (94–142 sinkers, 105–152 swings). Crochet's 35 sliders (all 2020–23, likely early versions of his sweeper), 5 splitters, and 1 unclassified pitch are excluded from his pitch mix. Miller's 3 pitchouts and Ohtani's single slow curve are also excluded.
 - **Statcast arm angle is not available for 2018**, so Ohtani's arm angle starts in 2020. Bat tracking starts partway through 2023 (355 swings), and my bat speed averages include bunts and checked swings that Baseball Savant's leaderboards filter out, so they run slightly lower than official numbers.
-- **Monthly hitting samples are small** (about 50–80 batted balls), so month-to-month changes of 1–2 mph can be noise. Months with fewer than 20 batted balls are left off the chart. Ohtani's batted balls against lefties in 2018–2020 (29–67 per season) are also small.
-- **Age is a confounder.** Cole was in his early-to-mid 30s, while Skubal, Miller, Brash, Ashby, and Crochet were in their mid-to-late 20s and Ohtani was 23–32, so some differences may reflect age, not injury.
+- **Monthly hitting samples are small** (about 50–80 batted balls), so month-to-month changes of 1–2 mph can be noise. Months with fewer than 20 batted balls are left off the chart. Ohtani's batted balls against lefties in 2018–2020 (29–67 per season) are also small. Acuña's 2026 is split before and after his first hamstring injury only; the dates of his second injured-list stint are approximate, so 'after' includes both his return and the second injury. His sprint speed rests on 62–90 competitive runs in 2020, 2021, and 2024.
+- **Age is a confounder.** Cole was in his early-to-mid 30s, while Skubal, Miller, Brash, Ashby, and Crochet were in their mid-to-late 20s, Ohtani was 23–32, and Acuña was 20–28, so some differences may reflect age, not injury.
 - **Injury details come from news reports**, not from the data. Dates of when a player was pitching hurt (for example Miller's lat issue) are approximate.
 - **This shows what changed, not why.**
 
@@ -279,6 +312,7 @@ matt-brash-analysis/      notebook + charts
 aaron-ashby-analysis/     notebook + charts
 garrett-crochet-analysis/ notebook + charts
 shohei-ohtani-analysis/   pitching_analysis/ and batting_analysis/ (notebook + charts each)
+ronald-acuna-jr-analysis/ notebook + charts
 ```
 
 ## Tools
