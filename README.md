@@ -2,7 +2,7 @@
 
 **Question:** How do MLB players' Statcast metrics change before and after an injury, and does getting velocity back mean a player is fully back?
 
-**Status:** In progress. Eleven pitcher case studies are complete (Gerrit Cole, Tarik Skubal, Bryce Miller, Matt Brash, Aaron Ashby, Garrett Crochet, Shohei Ohtani's pitching, Jacob deGrom, Sandy Alcántara, Daniel Hudson, and Chris Sale), plus nine hitters, Shohei Ohtani, Ronald Acuña Jr., Mike Trout, Yordan Alvarez, Bryce Harper, Cal Raleigh, Aaron Judge, Giancarlo Stanton, and Cody Bellinger. All 18 players' pitch data and injured-list history are also loaded into a SQLite database ([below](#sql-database)). Next: more players and more SQL queries.
+**Status:** In progress. Eleven pitcher case studies are complete (Gerrit Cole, Tarik Skubal, Bryce Miller, Matt Brash, Aaron Ashby, Garrett Crochet, Shohei Ohtani's pitching, Jacob deGrom, Sandy Alcántara, Daniel Hudson, and Chris Sale), plus nine hitters, Shohei Ohtani, Ronald Acuña Jr., Mike Trout, Yordan Alvarez, Bryce Harper, Cal Raleigh, Aaron Judge, Giancarlo Stanton, and Cody Bellinger. All 19 players' pitch data and injured-list history are also loaded into a SQLite database ([below](#sql-database)). Next: more players and more SQL queries.
 
 ## Data
 
@@ -682,11 +682,11 @@ To compare players in one place, I loaded the same CSVs into a SQLite database (
 
 | Table | Rows | Contents |
 |---|---|---|
-| `pitchesforbatter` | 182,330 | Every pitch to the eight hitters, with a `batter_name` column |
+| `pitchesforbatter` | 203,701 | Every pitch to the nine hitters, with a `batter_name` column |
 | `pitchesforpitcher` | 154,122 | Every pitch by the eleven pitchers, with a `pitcher_name` column |
-| `batters` | 8 | Player name and batting side (Raleigh is a switch-hitter) |
+| `batters` | 9 | Player name and batting side (Raleigh is a switch-hitter) |
 | `pitchers` | 11 | Player name and throwing hand |
-| `injuries` | 121 | One row per MLB injured-list stint: injury, start date, return date, and source |
+| `injuries` | 129 | One row per MLB injured-list stint: injury, start date, return date, and source |
 
 Ohtani appears in both player tables, and his injuries join to both. I built the `injuries` table by hand from each player's MLB.com transaction log, using these rules:
 
@@ -696,7 +696,7 @@ Ohtani appears in both player tables, and his injuries join to both. I built the
 
 **Queries so far** (in `queries.sql`):
 
-- **IL stints per player:** Stanton had the most (14), then Sale (11), Hudson and Judge (10 each), Trout and Acuña (9 each) and Harper, Cole, and deGrom (8 each); Raleigh had 1. This counts stints, not separate injuries, since some injuries span two stints.
+- **IL stints per player:** Stanton had the most (14), then Sale (11), Hudson and Judge (10 each), Trout and Acuña (9 each) and Harper, Bellinger, Cole, and deGrom (8 each); Raleigh had 1. This counts stints, not separate injuries, since some injuries span two stints.
 - **Stints by throwing hand (first join, `injuries` with `pitchers`):** the 4 left-handers had 23 stints (5.8 per pitcher) and the 7 right-handers 42 (6.0 per pitcher). These players were chosen because they were hurt, so this describes this group, not pitchers in general.
 
 ## Limitations
