@@ -1,0 +1,189 @@
+# Comparisons and Rankings
+
+Cross-player rankings pulled from the player sections in the [README](README.md). Every number here appears in, or is computed from, a player's own section, using the same definitions. Ranges are by season; seasons with very small samples are noted or left out. These players were chosen because they were hurt, so the rankings describe this group, not MLB as a whole.
+
+## Hitters
+
+### Bat speed (2023–2026, bat tracking era)
+
+Averages include all tracked swings, so they run slightly below Baseball Savant's official numbers, which count only competitive swings. Where computed, the competitive-swing figure (fastest 90% of swings) is in parentheses.
+
+| Rank | Hitter | Bat speed (mph) |
+|---|---|---|
+| 1 | Giancarlo Stanton | 77.4–79.6 |
+| 2 | Aaron Judge | 74.2–75.7 |
+| 2 | Yordan Alvarez | 74.9–75.7 |
+| 4 | Shohei Ohtani | 73.0–75.5 |
+| 5 | Ronald Acuña Jr. | 73.2–74.8 |
+| 6 | Bryce Harper | 72.3–73.7 |
+| 6 | Cal Raleigh | 72.6–73.4 |
+| 8 | Mike Trout | 71.9–73.2 (2024–2026) |
+| 9 | Trevor Story | 69.1–69.8 (71.0–71.1) |
+| 10 | Josh Naylor | 71.0–71.5 in 2023–2024, 67.9–68.6 in 2025–2026 (70.1–70.9) |
+| 11 | Cody Bellinger | 67.4–68.7 (69.0–70.2) |
+
+- **Bat speed and contact are separate skills.** Bellinger and Naylor have the slowest bats here and the two lowest full-season whiff rates (below).
+- **Most declined with age**, but Naylor's dropped about 2.5 mph in a single offseason (2024–25), before any reported injury.
+
+### Swing length (feet)
+
+| Hitter | Swing length |
+|---|---|
+| Stanton | 8.4–8.7 |
+| Judge | 8.0–8.1 |
+| Ohtani | about 7.8 |
+| Raleigh | 7.7–7.8 |
+| Bellinger | 7.6–7.8 |
+| Alvarez | 7.5–7.6 |
+| Naylor | 7.4–7.6 |
+| Trout | about 7.4 |
+| Acuña | 7.3–7.5 |
+| Harper | 7.2–7.3 |
+| Story | 7.1–7.3 |
+
+### Peak contact season
+
+| Hitter | Best exit velocity (mph) | Best barrel rate |
+|---|---|---|
+| Judge | 97.6 (2023) | 27.5% (2023) |
+| Stanton | 96.1 (2015) | 24.1% (2015) |
+| Ohtani | 95.7 (2024) | 23.5% (2025) |
+| Alvarez | 95.2 (2022) | 21.0% (2022) |
+| Acuña | 94.7 (2023) | 20.3% (2021) |
+| Trout | 93.7 (2020) | 19.7% (2022) |
+| Harper | 91.8 (2019) | 18.1% (2021) |
+| Raleigh | 91.3 (2025) | 19.5% (2025) |
+| Story | 91.3 (2025) | 13.9% (2016) |
+| Bellinger | 90.9 (2019) | 12.7% (2019) |
+| Naylor | 89.9 (2024) | 8.6% (2022) |
+
+Seasons with tiny samples are left out (Alvarez's 2020, 7 batted balls; Stanton's 2019, 36). Trout's 2020 is a 60-game season.
+
+### Lowest whiff rate in a full season
+
+| Hitter | Whiff rate |
+|---|---|
+| Bellinger | 15.8% (2025) |
+| Naylor | 15.9% (2026) |
+| Trout | 16.1% (2018) |
+| Acuña | 17.0% (2023) |
+| Alvarez | 17.2% (2026) |
+| Harper | 20.9% (2016) |
+| Story | 22.8% (2018) |
+| Judge | 26.8% (2021) |
+| Raleigh | 28.0% (2024) |
+| Stanton | 29.5% (2017) |
+
+Trout's and Harper's seasons before 2015 are not in their season tables, so their best years may be earlier.
+
+### Highest chase rate in a season
+
+| Hitter | Chase rate |
+|---|---|
+| Raleigh | 43.5% (2021, rookie half-season) |
+| Story | 43.4% (2026) |
+| Naylor | 39.6% (2023) |
+| Harper | 35.4% (2025) |
+| Stanton | 33.9% (2012) |
+| Bellinger | 32.4% (2024) |
+| Judge | 31.5% (2016, 43 batted balls) |
+| Alvarez | 30.6% (2024) |
+| Acuña | 28.6% (2026) |
+| Trout | 22.6% (2022; 2015 on) |
+
+- **Three hitters chased more after their injuries and never came back down:** Harper (25% → 32–35% after his 2022 elbow injury), Bellinger (23–24.5% → 30–32% after 2021), and Story (about 27–29% → 30–43% from 2021 on, rising gradually).
+- **Naylor has always chased a lot** (30.7–39.6% every season), so his chasing is an approach, not an injury sign.
+
+### Sprint speed (ft/s)
+
+| Hitter | Peak | 2026 | Change |
+|---|---|---|---|
+| Acuña | 29.6 (2018) | 27.2 | −2.4 |
+| Trout | 29.6 (2015) | 28.6 | −1.0 |
+| Story | 29.6 (2016, 2018) | 27.8 | −1.8 |
+| Bellinger | 28.8 (2017–2019) | 27.3 | −1.5 |
+| Ohtani | 28.8 | 27.7 | −1.1 |
+| Harper | 28.3 (2019) | 27.2 | −1.1 |
+| Naylor | 27.1 (2020) | 24.3 | −2.8 |
+
+Not analyzed: Alvarez, Raleigh, Judge, and Stanton. MLB average is about 27 ft/s.
+
+- **The biggest drops followed leg injuries:** Acuña (two ACL tears), Naylor (ankle fracture), and Bellinger (fibula fracture), each with a step down right after the injury. Harper's injuries were mostly to his arms and hands, and his speed held.
+- **Speed did not explain stolen bases.** Ohtani (59 in 2024), Story (31 in 2025), and Naylor (30 in 2025 and 2026, at about 24.4 ft/s) all stole more after the 2023 rule changes, without getting faster.
+
+### Swing flattening after a major injury
+
+| Hitter | Injury | What happened |
+|---|---|---|
+| Ohtani | Tommy John surgery (2018) | Flattened in 2019 (49.6% ground balls), recovered in 2021 |
+| Acuña | Right ACL tear (2021) | Flattened in 2022 (47.7% ground balls), recovered in 2023 |
+| Harper | Tommy John surgery (2022) | Flattened in 2023 (8.5° launch angle), recovered in 2024 |
+| Story | Elbow ligament repair (2023) | Kept flattening through 2026 (46.1% ground balls) |
+| Naylor | Oblique strain (2023) | Ground-ball rate rose to 53.0% after returning |
+| Alvarez, Raleigh | Knee surgery; oblique strains | No flattening |
+
+## Pitchers
+
+### Peak four-seam velocity (season average, mph)
+
+| Pitcher | Peak |
+|---|---|
+| deGrom | 99.2 (2021) |
+| Alcántara | 98.6 (2017, relief); 98.1 as a starter (2021) |
+| Ohtani | 98.4 (2025) |
+| Cole | 97.8 (2022) |
+| Ashby | 97.7 (2026, sinker) |
+| Skubal | 97.6 (2025) |
+| Crochet | 97.2 (2024); 100.1 on 85 pitches in 2020 |
+| Hudson | 97.0 (2021–2022) |
+| Sale | 97.0 (2010, relief, fastball); 96.0 as a starter (2026) |
+| Miller | 95.9 (2026) |
+
+Brash's four-seam samples after surgery are too small to rank; his main pitch is his slider.
+
+### Arm angle (latest season, lowest to highest)
+
+| Pitcher | Arm angle (°) |
+|---|---|
+| Sale | 11.6 (2026; 9.1 in 2025) |
+| Hudson | 28.6 (2024) |
+| Brash | 30.4 (2026) |
+| deGrom | 32.1 (2026) |
+| Crochet | 32.1 (2026) |
+| Ohtani | 32.4 (2026) |
+| Alcántara | 33.5 (2026) |
+| Cole | 38.5 (2026) |
+| Miller | 49.2 (2026) |
+| Skubal | 51.4 (2026) |
+| Ashby | 54.4 (2026) |
+
+Biggest changes: Crochet −25° (56.8 in 2021 → 32.1), Ohtani −13° (45.4 → 32.4), Ashby +7.4° (47.0 → 54.4), Sale −4.9° (16.5 → 11.6).
+
+### Velocity back, whiffs not: the last season before Tommy John surgery vs. the latest season
+
+| Pitcher | Velocity before → latest (mph) | Whiff rate before → latest |
+|---|---|---|
+| Cole | 95.9 → 96.8 | 22.8% → 19.7% |
+| Ohtani (second surgery) | 96.8 → 98.1 | 27.7% → 28.5% |
+| deGrom (second surgery) | 98.7 → 97.3 | 39.7% → 30.9% |
+| Alcántara | 98.0 → 97.5 | 23.2% → 18.6% |
+| Sale | 93.1 → 96.0 (fastball) | 30.1% → 27.7% |
+
+Four of the five matched or beat their pre-surgery velocity (deGrom settled about 1.5 mph lower), but four of the five lost whiffs. Ohtani is the exception, and even his whiff rate stayed below his 2018 and 2022 peaks. deGrom's and Ohtani's "before" seasons were cut short by the injury (6 and 23 outings).
+
+### Did velocity warn before an arm injury?
+
+| Warned (in-season velocity decline first) | Did not warn |
+|---|---|
+| Cole (late 2023), Brash (late 2023), Ohtani (2018 and 2023), Ashby (2022), Miller (while pitching hurt, 2025–2026) | deGrom, Alcántara (2023), Hudson (2021), Sale (2019), Crochet (once compared month to month) |
+
+**Arm angle may be the better clue:** Alcántara's and Sale's both dropped noticeably in the weeks before their 2023 injuries, while their velocity held.
+
+### Pitch mix after surgery
+
+- **Widened:** deGrom and Alcántara added or brought back pitches.
+- **Narrowed:** Sale leaned on his slider (47.3% in 2025), Brash on his slider (about 60%), Ashby on his sinker (with a move to relief).
+
+## Injured-list stints per player
+
+From the SQL database (`queries.sql`): Stanton 14, Sale 11, Judge and Hudson 10, Trout, Acuña, and Story 9, Harper, Bellinger, Cole, and deGrom 8, Miller, Crochet, and Alvarez 5, Ashby, Brash, and Ohtani 4, Alcántara, Skubal, and Naylor 3, Raleigh 1. This counts stints, not separate injuries, and leaves out injuries played through without a stint (such as Naylor's 2026 wrist).
