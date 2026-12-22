@@ -17,10 +17,11 @@ Averages include all tracked swings, so they run slightly below Baseball Savant'
 | 5 | Ronald Acuña Jr. | 73.2–74.8 |
 | 6 | Bryce Harper | 72.3–73.7 |
 | 6 | Cal Raleigh | 72.6–73.4 |
-| 8 | Mike Trout | 71.9–73.2 (2024–2026) |
-| 9 | Trevor Story | 69.1–69.8 (71.0–71.1) |
-| 10 | Josh Naylor | 71.0–71.5 in 2023–2024, 67.9–68.6 in 2025–2026 (70.1–70.9) |
-| 11 | Cody Bellinger | 67.4–68.7 (69.0–70.2) |
+| 8 | Carlos Correa | 71.9–73.5 (73.5–75.0) |
+| 9 | Mike Trout | 71.9–73.2 (2024–2026) |
+| 10 | Trevor Story | 69.1–69.8 (71.0–71.1) |
+| 11 | Josh Naylor | 71.0–71.5 in 2023–2024, 67.9–68.6 in 2025–2026 (70.1–70.9) |
+| 12 | Cody Bellinger | 67.4–68.7 (69.0–70.2) |
 
 - **Bat speed and contact are separate skills.** Bellinger and Naylor have the slowest bats here and the two lowest full-season whiff rates (below).
 - **Most declined with age**, but Naylor's dropped about 2.5 mph in a single offseason (2024–25), before any reported injury.
@@ -39,6 +40,7 @@ Averages include all tracked swings, so they run slightly below Baseball Savant'
 | Trout | about 7.4 |
 | Acuña | 7.3–7.5 |
 | Harper | 7.2–7.3 |
+| Correa | 7.2 (every season) |
 | Story | 7.1–7.3 |
 
 ### Peak contact season
@@ -54,6 +56,7 @@ Averages include all tracked swings, so they run slightly below Baseball Savant'
 | Harper | 91.8 (2019) | 18.1% (2021) |
 | Raleigh | 91.3 (2025) | 19.5% (2025) |
 | Story | 91.3 (2025) | 13.9% (2016) |
+| Correa | 91.0 (2016) | 12.9% (2019, 75 games) |
 | Bellinger | 90.9 (2019) | 12.7% (2019) |
 | Naylor | 89.9 (2024) | 8.6% (2022) |
 
@@ -68,6 +71,7 @@ Seasons with tiny samples are left out (Alvarez's 2020, 7 batted balls; Stanton'
 | Trout | 16.1% (2018) |
 | Acuña | 17.0% (2023) |
 | Alvarez | 17.2% (2026) |
+| Correa | 19.6% (2021; 18.6% in 86 games in 2024) |
 | Harper | 20.9% (2016) |
 | Story | 22.8% (2018) |
 | Judge | 26.8% (2021) |
@@ -86,6 +90,7 @@ Trout's and Harper's seasons before 2015 are not in their season tables, so thei
 | Harper | 35.4% (2025) |
 | Stanton | 33.9% (2012) |
 | Bellinger | 32.4% (2024) |
+| Correa | 32.0% (2026, 32 games); 31.4% in 2015 |
 | Judge | 31.5% (2016, 43 batted balls) |
 | Alvarez | 30.6% (2024) |
 | Acuña | 28.6% (2026) |
@@ -105,6 +110,7 @@ Trout's and Harper's seasons before 2015 are not in their season tables, so thei
 | Ohtani | 28.8 | 27.7 | −1.1 |
 | Harper | 28.3 (2019) | 27.2 | −1.1 |
 | Naylor | 27.1 (2020) | 24.3 | −2.8 |
+| Correa | 28.3 (2015) | 27.2 (58 runs) | −1.1 (−1.8 to 2025) |
 
 Not analyzed: Alvarez, Raleigh, Judge, and Stanton. MLB average is about 27 ft/s.
 
@@ -120,6 +126,7 @@ Not analyzed: Alvarez, Raleigh, Judge, and Stanton. MLB average is about 27 ft/s
 | Harper | Tommy John surgery (2022) | Flattened in 2023 (8.5° launch angle), recovered in 2024 |
 | Story | Elbow ligament repair (2023) | Kept flattening through 2026 (46.1% ground balls) |
 | Naylor | Oblique strain (2023) | Ground-ball rate rose to 53.0% after returning |
+| Correa | Plantar fasciitis (2023, played through) | Launch angle fell 14.1° → 8.9° after May 22; kept flattening to about 7° in 2025–2026 |
 | Alvarez, Raleigh | Knee surgery; oblique strains | No flattening |
 
 ## Pitchers
@@ -189,4 +196,4 @@ Four of the six matched or beat their pre-surgery velocity (deGrom settled about
 
 ## Injured-list stints per player
 
-From the SQL database (`queries.sql`): Stanton 14, Sale 11, Judge and Hudson 10, Trout, Acuña, Story, and Buehler 9, Harper, Bellinger, Cole, and deGrom 8, Miller, Crochet, and Alvarez 5, Ashby, Brash, and Ohtani 4, Alcántara, Skubal, and Naylor 3, Raleigh 1. This counts stints, not separate injuries, and leaves out injuries played through without a stint (such as Naylor's 2026 wrist).
+From the SQL database (`queries.sql`): Stanton 14, Sale 11, Judge, Hudson, and Correa 10, Trout, Acuña, Story, and Buehler 9, Harper, Bellinger, Cole, and deGrom 8, Miller, Crochet, and Alvarez 5, Ashby, Brash, and Ohtani 4, Alcántara, Skubal, and Naylor 3, Raleigh 1. This counts stints, not separate injuries, and leaves out injuries played through without a stint (such as Naylor's 2026 wrist).
