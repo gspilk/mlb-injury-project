@@ -139,6 +139,7 @@ Not analyzed: Alvarez, Raleigh, Judge, and Stanton. MLB average is about 27 ft/s
 | Alcántara | 98.6 (2017, relief); 98.1 as a starter (2021) |
 | Ohtani | 98.4 (2025) |
 | Buehler | 98.3 (2017, relief); 96.8 as a starter (2020) |
+| Strider | 98.2 (2022, partly relief); 97.2 as a full-time starter (2023) |
 | Cole | 97.8 (2022) |
 | Ashby | 97.7 (2026, sinker) |
 | Skubal | 97.6 (2025) |
@@ -162,13 +163,14 @@ Brash's four-seam samples after surgery are too small to rank; his main pitch is
 | Alcántara | 33.5 (2026) |
 | Cole | 38.5 (2026) |
 | Buehler | 45.9 (2026) |
+| Strider | 46.1 (2026; 43.1 in 2025) |
 | Miller | 49.2 (2026) |
 | Skubal | 51.4 (2026) |
 | Ashby | 54.4 (2026) |
 
 Biggest changes: Crochet −25° (56.8 in 2021 → 32.1), Ohtani −13° (45.4 → 32.4), Buehler −7.6° (53.5 in 2021 → 45.9), Ashby +7.4° (47.0 → 54.4), Sale −4.9° (16.5 → 11.6).
 
-### Velocity back, whiffs not: the last season before Tommy John surgery vs. the latest season
+### Velocity back, whiffs not: the last season before elbow surgery vs. the latest season
 
 | Pitcher | Velocity before → latest (mph) | Whiff rate before → latest |
 |---|---|---|
@@ -178,22 +180,23 @@ Biggest changes: Crochet −25° (56.8 in 2021 → 32.1), Ohtani −13° (45.4 �
 | Alcántara | 98.0 → 97.5 | 23.2% → 18.6% |
 | Sale | 93.1 → 96.0 (fastball) | 30.1% → 27.7% |
 | Buehler (second surgery) | 95.2 → 94.0 | 23.5% → 18.2% |
+| Strider (internal brace) | 97.2 → 95.1 | 35.9% → 26.2% |
 
-Four of the six matched or beat their pre-surgery velocity (deGrom settled about 1.5 mph lower and Buehler 1.2 lower, 2.8 below his 2020 peak), but five of the six lost whiffs. Ohtani is the exception, and even his whiff rate stayed below his 2018 and 2022 peaks. Buehler is the only one who got neither back. deGrom's, Ohtani's, and Buehler's "before" seasons were cut short by the injury (6, 23, and 12 outings).
+Four of the seven matched or beat their pre-surgery velocity (deGrom settled about 1.5 mph lower, Buehler 1.2 lower, and Strider 2.1 lower), but six of the seven lost whiffs. Ohtani is the exception, and even his whiff rate stayed below his 2018 and 2022 peaks. Buehler and Strider got neither back, and Strider's whiff drop (9.7 points) is the largest. deGrom's, Ohtani's, and Buehler's "before" seasons were cut short by the injury (6, 23, and 12 outings); Strider's 2024 was only two starts, so his "before" season is 2023. All had Tommy John surgery except Strider, whose ligament was repaired with an internal brace.
 
 ### Did velocity warn before an arm injury?
 
 | Warned (in-season velocity decline first) | Did not warn |
 |---|---|
-| Cole (late 2023), Brash (late 2023), Ohtani (2018 and 2023), Ashby (2022), Miller (while pitching hurt, 2025–2026) | deGrom, Alcántara (2023), Hudson (2021), Sale (2019), Crochet (once compared month to month), Buehler (2022, velocity rising) |
+| Cole (late 2023), Brash (late 2023), Ohtani (2018 and 2023), Ashby (2022), Miller (while pitching hurt, 2025–2026), Strider (2024 and 2026) | deGrom, Alcántara (2023), Hudson (2021), Sale (2019), Crochet (once compared month to month), Buehler (2022, velocity rising) |
 
-**Arm angle may be the better clue:** Alcántara's and Sale's both dropped noticeably in the weeks before their 2023 injuries, while their velocity held, and Buehler's slid from mid-2021 into 2022, with his lowest 2022 starts right before the injury.
+**Arm angle may be the better clue:** Alcántara's and Sale's both dropped noticeably in the weeks before their 2023 injuries, while their velocity held, and Buehler's slid from mid-2021 into 2022, with his lowest 2022 starts right before the injury. Strider's arm angle, spin, and ride all slipped in the second half of 2023 while his velocity held.
 
 ### Pitch mix after surgery
 
-- **Widened:** deGrom and Alcántara added or brought back pitches, and Buehler went from about 53% four-seamers (2019–2020) to seven pitches with none above about a quarter (2026).
+- **Widened:** deGrom and Alcántara added or brought back pitches, Buehler went from about 53% four-seamers (2019–2020) to seven pitches with none above about a quarter (2026), and Strider from 67% four-seamers (2022) to 48% (2026), adding a curveball before his surgery.
 - **Narrowed:** Sale leaned on his slider (47.3% in 2025), Brash on his slider (about 60%), Ashby on his sinker (with a move to relief).
 
 ## Injured-list stints per player
 
-From the SQL database (`queries.sql`): Stanton 14, Sale 11, Judge, Hudson, and Correa 10, Trout, Acuña, Story, and Buehler 9, Harper, Bellinger, Cole, and deGrom 8, Miller, Crochet, and Alvarez 5, Ashby, Brash, and Ohtani 4, Alcántara, Skubal, and Naylor 3, Raleigh 1. This counts stints, not separate injuries, and leaves out injuries played through without a stint (such as Naylor's 2026 wrist).
+From the SQL database (`queries.sql`): Stanton 14, Sale 11, Judge, Hudson, and Correa 10, Trout, Acuña, Story, and Buehler 9, Harper, Bellinger, Cole, and deGrom 8, Strider 6, Miller, Crochet, and Alvarez 5, Ashby, Brash, and Ohtani 4, Alcántara, Skubal, and Naylor 3, Raleigh 1. This counts stints, not separate injuries, and leaves out injuries played through without a stint (such as Naylor's 2026 wrist).
