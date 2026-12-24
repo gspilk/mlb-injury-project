@@ -1,0 +1,37 @@
+# Trevor Story — hitting
+
+*Part of the [MLB Player Injury Recovery Analysis](../README.md). Rankings across players are in [COMPARISONS.md](../COMPARISONS.md), and data caveats in [LIMITATIONS.md](../LIMITATIONS.md).*
+
+**Injuries covered:** thumb 2016, shoulder 2017, thumb 2019, elbow 2021, wrist and heel 2022, elbow ligament repair 2023, shoulder dislocation 2024, sports hernia 2026
+
+Story is a right-handed-hitting shortstop who debuted with the Rockies in 2016, made the All-Star team and won the Silver Slugger in 2018 and 2019, and signed with the Red Sox in March 2022 (via Baseball Reference). His injured-list stints were for a torn ligament in his left thumb that ended his rookie season (July 31, 2016), a left shoulder strain (May 10–23, 2017), a right thumb sprain (June 20 – July 2, 2019), right elbow inflammation after he left a game on May 27, 2021 (May 28 – June 10, per news reports), a right hand injury from a pitch he was hit by while swinging on July 12, 2022, later found to be a hairline fracture near his wrist (July 13 – August 27, per news reports), a left heel contusion that ended his 2022 (September 19), a right elbow ulnar collateral ligament repair that kept him out until August 8, 2023, a left shoulder dislocation (April 6 – September 7, 2024), and a sports hernia (May 15 – August 30, 2026). He also missed a few games with a right elbow strain in September 2018 without an injured-list stint, so 2018 is not marked. Crimson marks 2016, 2017, 2019, and 2021–2024 and 2026. His data covers 2016–2026 (18,836 pitches). His home runs match Baseball Reference in every season, and his games in every season except three (two in 2023, one in 2025), most likely games in which he did not bat. His first six seasons were with Colorado, whose home park, Coors Field, is at high altitude, so his home and road numbers are compared below.
+
+| Season | Exit velocity (mph) | Launch angle (°) | Hard-hit rate | Barrel rate | Home runs | Whiff rate | Chase rate | Sprint speed (ft/s) | Batted balls |
+|---|---|---|---|---|---|---|---|---|---|
+| 2016 | 91.0 | 18.0 | 44.5% | 13.9% | 27 | 27.4% | 28.4% | 29.6 | 238 |
+| 2017 | 89.3 | 19.4 | 38.3% | 10.5% | 24 | 29.7% | 26.7% | 29.3 | 310 |
+| 2018 | 91.0 | 15.9 | 46.1% | 12.7% | 37 | 22.8% | 28.4% | 29.6 | 431 |
+| 2019 | 91.0 | 17.5 | 46.0% | 8.6% | 35 | 24.7% | 28.6% | 29.2 | 416 |
+| 2020 | 90.0 | 20.8 | 41.3% | 8.7% | 11 | 23.4% | 28.3% | 28.9 | 171 |
+| 2021 | 90.6 | 17.4 | 42.6% | 9.9% | 24 | 25.5% | 30.3% | 28.6 | 392 |
+| 2022 | 88.9 | 17.8 | 40.6% | 11.3% | 16 | 27.6% | 33.1% | 28.4 | 239 |
+| 2023 | 87.9 | 15.5 | 39.8% | 9.7% | 3 | 28.6% | 30.6% | 28.8 | 103 |
+| 2024 | 86.1 | 18.7 | 29.5% | 6.6% | 2 | 27.7% | 34.9% | 28.1 | 61 |
+| 2025 | 91.3 | 14.0 | 47.0% | 9.8% | 25 | 27.2% | 35.2% | 28.6 | 433 |
+| 2026 | 86.8 | 14.6 | 36.5% | 5.4% | 5 | 28.8% | 43.4% | 27.8 | 167 |
+
+- **His injuries showed up directly in his contact.** His three weakest contact seasons were injury years: 2023 (87.9 mph, after the elbow repair), 2024 (86.1 mph and a 29.5% hard-hit rate, the shoulder), and 2026 (86.8 mph and a career-low 5.4% barrel rate, the sports hernia). That is unlike Bellinger and Stanton, whose injury seasons did not stand out. In his healthy 2025, after both surgeries, he posted his career-best exit velocity (91.3 mph) and hard-hit rate (47.0%).
+- **His swing flattened after the elbow surgery and kept flattening.** His ground-ball rate was 31.8–36.5% from 2016 to 2022, then 39.8% (2023), 43.6% (2025), and 46.1% (2026); his line-drive rate fell from 28–34% in 2016 and 2018–2020 to 20.5% and 20.4% in 2025–2026; and his launch angle was a career-low 14.0° and 14.6°. So his hardest contact, in 2025, came mostly on the ground, and his OPS+ was 104. Ohtani, Acuña, and Harper flattened for one season after surgery and then recovered; Story did not. He was 30 to 33 in these seasons, so age or a change in approach may also play a part.
+- **Coors Field inflated his early power.** In 2016, 2018, and 2019 he homered on 11.0–13.4% of his batted balls at home and 5.3–8.7% on the road, with exit velocity only 0.7–1.5 mph higher at home, so the park, not harder contact, made the difference (in 2017, 2020, and 2021 his home and road rates were similar). On the road in 2025 he homered on 6.7% of batted balls, within his Colorado road range, so part of his power decline after 2021 reflects leaving Coors, not only injuries. Adjusted for park, his OPS+ was 120–127 in 2016 and 2018–2020, 102 in 2022, 52 in his first season back from the elbow repair (2023, 43 games), 104 in 2025, and 75 in 2026 (via Baseball Reference).
+- **He has chased more every few years.** His chase rate was 26.7–28.6% from 2016 to 2020, then 30.3% (2021), 33.1% (2022), 34.9–35.2% (2024–2025), and 43.4% in 2026, the highest here except Raleigh's 2021 rookie half-season. In 2026 he was already at 43.8% before his injury. His whiff rate was 22.8–24.7% at his best (2018–2019) and 27–29% in every Boston season, and his offspeed whiff rate rose from 21.5–27.8% (2018–2021) to 34.8–40.3% (2024–2026). With Harper and Bellinger, he is the third hitter here who chased more after his injuries, though his rise was gradual.
+- **His bat is slow but held steady.** His bat speed was 69.1–69.8 mph in his full tracked seasons (2023, 2025, 2026), or 71.0–71.1 counting only his fastest 90% of swings, among the slowest here with Bellinger and Naylor, with no drop after the shoulder or the hernia. His swing is among the shortest here, with Harper's and Correa's (7.1–7.3 feet). Bat tracking starts after his elbow repair, so his Colorado bat speed is unknown.
+- **His speed declined with age more than with any injury.** His sprint speed was 29.2–29.6 ft/s in 2016–2019, 28.1–28.8 in 2021–2025, and a career-low 27.8 in 2026, the hernia season; his home-to-first time slowed steadily from 4.16 to 4.44 seconds. In 2025 he stole a career-high 31 bases at about 1 ft/s slower than as a rookie, so the steals came from running more and better, helped by the 2023 rule changes, not from speed.
+- **His 2021 elbow stint showed up in his swing.** After returning on June 10 he hit the ball harder (89.1 → 91.4 mph), but his whiff rate rose 2.8 points and his line-drive rate fell from 29.3% to 21.4%, while in his healthy 2018 and 2025, split at the same dates, his whiff rate fell (−1.6 and −1.8 points) and his line-drive rate rose (about +2 points). The same elbow needed ligament repair after 2022, though the data cannot connect the two. After his 2017 shoulder and 2019 thumb stints, his changes matched his healthy seasons.
+- **He came back from the 2026 sports hernia hitting much softer.** His exit velocity fell from 88.3 to 83.9 mph after returning on August 30, while in 2018 and 2025, split at the same dates, it rose (+1.8 and +3.5 mph), and his line-drive rate fell from 22.7% to 15.8%. The "after" sample is 57 batted balls.
+- **His platoon advantage faded.** As a right-handed hitter he hit left-handed pitchers harder in every Colorado season but 2020, by as much as 7.3 mph (2016, 56 batted balls); since 2022 he has hit them about the same as or softer than righties.
+
+![Story exit velocity by season](story_exit_velo_by_season.png)
+![Story hard-hit rate by season](story_hard_hit_rate_by_season.png)
+![Story barrel rate by season](story_barrelrate_by_season.png)
+![Story whiff rate by season](story_whiffrate_by_season.png)
+![Story sprint speed by season](story_sprint_speed_by_season.png)

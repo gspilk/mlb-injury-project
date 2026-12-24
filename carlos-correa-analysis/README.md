@@ -1,0 +1,38 @@
+# Carlos Correa — hitting
+
+*Part of the [MLB Player Injury Recovery Analysis](../README.md). Rankings across players are in [COMPARISONS.md](../COMPARISONS.md), and data caveats in [LIMITATIONS.md](../LIMITATIONS.md).*
+
+**Injuries covered:** thumb 2017, back 2018, rib and back 2019, plantar fasciitis 2023, oblique and plantar fasciitis 2024, concussion 2025, ankle tendon surgery 2026
+
+Correa is a right-handed-hitting infielder from Puerto Rico, drafted first overall by the Astros in 2012. He debuted in June 2015 and won the AL Rookie of the Year award, was an All-Star in 2017, 2021, and 2024, and won a Gold Glove at shortstop in 2021 (via Baseball Reference). He signed with Minnesota in 2022; after the 2022 season, deals with the Giants and Mets fell through over concerns about the right ankle he had surgically repaired in 2014, in the minors, and he re-signed with the Twins, who traded him back to Houston in July 2025, where he moved to third base (per news reports). His injured-list stints were for a torn ligament in his left thumb (July 18 – September 3, 2017), lower back soreness (June 26 – August 10, 2018), a fractured rib (May 29 – July 26, 2019), back discomfort (August 20 – September 17, 2019), a right middle finger contusion (May 6–18, 2022), left foot plantar fasciitis (September 19 – October 2, 2023), a right oblique strain (April 13–29, 2024), right foot plantar fasciitis (July 16 – September 14, 2024), and a concussion (May 16–23, 2025). On May 5, 2026, he tore the peroneus brevis tendon in his left ankle while swinging in the batting cage and had surgery on May 11, ending his season (per news reports). He played through the 2023 plantar fasciitis from May 22, when he first felt it, until his September stint, calling it the most painful injury he had played through (per news reports). Two health-and-safety stints (July 2021, an illness, and May–June 2022, COVID-19) are left out. Crimson marks 2017, 2018, 2019, 2023, 2024, and 2026; his short 2022 and 2025 stints are gray. His data covers 2015–2026 (22,063 pitches). His home runs match Baseball Reference in every season, and his games in every season except two (two in 2023 and one in 2025), most likely games in which he did not bat. MLB found that the Astros used electronic sign stealing during the 2017 season and early in 2018. His home and road whiff rates in 2017–2019 were mixed: in 2017 he whiffed less at home on fastballs (12.8% vs. 17.0%) and offspeed pitches but more on breaking balls (30.7% vs. 27.5%), while in 2019, with no violations found, he whiffed more at home on every pitch group. The samples (25–264 swings per group) are too small to draw conclusions about the sign stealing.
+
+| Season | Exit velocity (mph) | Launch angle (°) | Hard-hit rate | Barrel rate | Home runs | Whiff rate | Chase rate | Sprint speed (ft/s) | Batted balls |
+|---|---|---|---|---|---|---|---|---|---|
+| 2015 | 90.0 | 8.3 | 40.6% | 8.9% | 22 | 18.8% | 31.4% | 28.3 | 308 |
+| 2016 | 91.0 | 7.0 | 43.5% | 7.7% | 20 | 23.2% | 27.9% | 28.0 | 431 |
+| 2017 | 90.5 | 9.3 | 45.8% | 9.3% | 24 | 20.1% | 25.2% | 27.7 | 333 |
+| 2018 | 88.2 | 11.6 | 33.4% | 7.0% | 15 | 22.2% | 25.6% | 27.8 | 302 |
+| 2019 | 89.0 | 12.5 | 40.2% | 12.9% | 21 | 22.8% | 28.1% | 27.6 | 199 |
+| 2020 | 88.8 | 11.3 | 41.8% | 5.9% | 5 | 21.2% | 31.9% | 27.2 | 151 |
+| 2021 | 90.2 | 12.1 | 42.7% | 9.4% | 26 | 19.6% | 24.1% | 27.0 | 445 |
+| 2022 | 89.9 | 11.6 | 44.7% | 11.4% | 22 | 20.5% | 26.8% | 27.1 | 405 |
+| 2023 | 90.4 | 10.6 | 45.9% | 9.6% | 18 | 22.7% | 26.8% | 26.6 | 382 |
+| 2024 | 90.3 | 9.0 | 44.7% | 9.2% | 14 | 18.6% | 25.6% | 26.8 | 262 |
+| 2025 | 90.5 | 7.3 | 45.9% | 6.8% | 13 | 20.1% | 28.9% | 26.5 | 422 |
+| 2026 | 89.2 | 7.2 | 41.2% | 10.3% | 3 | 21.0% | 32.0% | 27.2 | 97 |
+
+- **He came back from the 2018 back injury making much weaker contact.** His exit velocity fell from 89.3 mph before his June 26 stint to 85.9 after his August 10 return, while his healthy 2016 and 2021 split at the same dates fell only 0.7–0.8 mph. His line-drive rate dropped from 28.6% to 18.4% and his popup rate more than doubled (6.0% to 14.6%), yet his whiff rate fell (23.0% to 20.7%): he kept making contact, just weak contact. The "after" sample is 103 batted balls. His 2018 hard-hit rate (33.4%) and exit velocity (88.2) are his lowest of any season, his OPS+ fell from 155 to 99 (via Baseball Reference), and the drop in 2018–2019 came against right-handers (87.6 and 87.4 mph), while against lefties he held at 89.9 and 93.3.
+- **He bounced back in 2019 with his best power.** In 75 games around a fractured rib and back discomfort he posted his highest barrel rate (12.9%) and lowest ground-ball rate (38.9%), with 21 home runs.
+- **The 2023 foot injury changed how he hit the ball, not how often he missed.** His 2023 contact was among his best (45.9% hard-hit, tied for his highest, and 90.4 mph), but he hit .230 with an OPS+ of 94 and grounded into 30 double plays (via Baseball Reference). After May 22, when the plantar fasciitis began, his launch angle fell from 14.1° to 8.9° and his ground-ball rate rose from 43.4% to 47.7%; his healthy 2021 split at the same date showed only a 2.5° drop and no change in ground balls. His whiff rate was actually higher before May 22 (26.4%) than after (20.8%), and 2022 showed the same early-season pattern (25.2% to 19.2%), so his higher 2023 whiff rate came mostly from a slow start, not the foot.
+- **His breaking-ball whiffs peaked in both major injury seasons.** His whiff rate on breaking balls was 37.9% in 2018 (219 swings) and 35.8% in 2023 (341 swings), his two highest, while his fastball whiff rate stayed at 13–14%. Because his 2023 whiffs were highest before the foot injury, this is a pattern across injury seasons, not evidence that the injuries caused it. His offspeed samples (28–148 swings a season) are too small to compare.
+- **He bounced back again in 2024 before the other foot gave out.** His whiff rate fell to 18.6%, his lowest of any season, his breaking-ball whiff rate to 26.4%, and his OPS+ rose to 152 (via Baseball Reference), before right foot plantar fasciitis cost him two months.
+- **His swing has flattened in his 30s.** His launch angle was 7.0–9.3° in 2015–2017, 10.6–12.5° in 2018–2023, then 9.0° in 2024 and 7.2–7.3° in 2025–2026, and his fly-ball rate fell from 25.9% (2022) to 18.8% (2025). His exit velocity held at 88.2–91.0 mph in every season.
+- **His bat has slowed steadily, consistent with aging.** His bat speed fell a little every season, from 73.5 mph in 2023 to 71.9 in 2026 (75.0 to 73.5 counting only his fastest 90% of swings), from ages 28 to 31, with no single-season drop, and his swing length was 7.2 feet in every season. His 2023 figure covers only the second half, after tracking began.
+- **He lost speed gradually, with a dip in the foot-injury season.** His sprint speed fell from 28.3 ft/s as a rookie (when he stole 14 bases) to 27.0–27.8 in 2017–2022, 26.6 in 2023, and 26.5 in 2025, and his home-to-first time slowed from 4.26 seconds (2016) to 4.64 (2025). His 2026 figure (27.2) rests on only 58 competitive runs.
+- **He has a typical platoon split for a right-handed hitter.** He hit left-handed pitchers harder in 9 of 12 seasons and whiffed less against them in most, on 34–155 batted balls a season against lefties.
+
+![Correa exit velocity by season](correa_exit_velo_by_season.png)
+![Correa hard-hit rate by season](correa_hard_hit_rate_by_season.png)
+![Correa barrel rate by season](correa_barrelrate_by_season.png)
+![Correa whiff rate by season](correa_whiffrate_by_season.png)
+![Correa sprint speed by season](correa_sprint_speed_by_season.png)
