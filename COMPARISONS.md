@@ -143,6 +143,7 @@ Not analyzed: Alvarez, Raleigh, Judge, and Stanton. MLB average is about 27 ft/s
 | Pitcher | Peak |
 |---|---|
 | deGrom | 99.2 (2021) |
+| Díaz | 99.1 (2022, relief; fastball) |
 | Alcántara | 98.6 (2017, relief); 98.1 as a starter (2021) |
 | Ohtani | 98.4 (2025) |
 | Buehler | 98.3 (2017, relief); 96.8 as a starter (2020) |
@@ -162,6 +163,7 @@ Brash's four-seam samples after surgery are too small to rank; his main pitch is
 | Pitcher | Arm angle (°) |
 |---|---|
 | Sale | 11.6 (2026; 9.1 in 2025) |
+| Díaz | 12.7 (2026; 16.7 in 2025) |
 | Hudson | 28.6 (2024) |
 | Brash | 30.4 (2026) |
 | deGrom | 32.1 (2026) |
@@ -175,7 +177,7 @@ Brash's four-seam samples after surgery are too small to rank; his main pitch is
 | Skubal | 51.4 (2026) |
 | Ashby | 54.4 (2026) |
 
-Biggest changes: Crochet −25° (56.8 in 2021 → 32.1), Ohtani −13° (45.4 → 32.4), Buehler −7.6° (53.5 in 2021 → 45.9), Ashby +7.4° (47.0 → 54.4), Sale −4.9° (16.5 → 11.6).
+Biggest changes: Crochet −25° (56.8 in 2021 → 32.1), Ohtani −13° (45.4 → 32.4), Díaz −7.8° (20.5 in 2021 → 12.7), Buehler −7.6° (53.5 in 2021 → 45.9), Ashby +7.4° (47.0 → 54.4), Sale −4.9° (16.5 → 11.6).
 
 ### Velocity back, whiffs not: the last season before elbow surgery vs. the latest season
 
@@ -191,13 +193,15 @@ Biggest changes: Crochet −25° (56.8 in 2021 → 32.1), Ohtani −13° (45.4 �
 
 Four of the seven matched or beat their pre-surgery velocity (deGrom settled about 1.5 mph lower, Buehler 1.2 lower, and Strider 2.1 lower), but six of the seven lost whiffs. Ohtani is the exception, and even his whiff rate stayed below his 2018 and 2022 peaks. Buehler and Strider got neither back, and Strider's whiff drop (9.7 points) is the largest. deGrom's, Ohtani's, and Buehler's "before" seasons were cut short by the injury (6, 23, and 12 outings); Strider's 2024 was only two starts, so his "before" season is 2023. All had Tommy John surgery except Strider, whose ligament was repaired with an internal brace.
 
+Díaz, whose surgery was on his knee, not his elbow, followed a similar path: his fastball went from 99.1 mph in 2022 to 97.2 in 2025 and his whiff rate from 47.8% to 38.0%, though his 2025 results were elite.
+
 ### Did velocity warn before an arm injury?
 
 | Warned (in-season velocity decline first) | Did not warn |
 |---|---|
-| Cole (late 2023), Brash (late 2023), Ohtani (2018 and 2023), Ashby (2022), Miller (while pitching hurt, 2025–2026), Strider (2024 and 2026) | deGrom, Alcántara (2023), Hudson (2021), Sale (2019), Crochet (once compared month to month), Buehler (2022, velocity rising) |
+| Cole (late 2023), Brash (late 2023), Ohtani (2018 and 2023), Ashby (2022), Miller (while pitching hurt, 2025–2026), Strider (2024 and 2026), Díaz (2026) | deGrom, Alcántara (2023), Hudson (2021), Sale (2019), Crochet (once compared month to month), Buehler (2022, velocity rising) |
 
-**Arm angle may be the better clue:** Alcántara's and Sale's both dropped noticeably in the weeks before their 2023 injuries, while their velocity held, and Buehler's slid from mid-2021 into 2022, with his lowest 2022 starts right before the injury. Strider's arm angle, spin, and ride all slipped in the second half of 2023 while his velocity held.
+**Arm angle may be the better clue:** Alcántara's and Sale's both dropped noticeably in the weeks before their 2023 injuries, while their velocity held, and Buehler's slid from mid-2021 into 2022, with his lowest 2022 starts right before the injury. Strider's arm angle, spin, and ride all slipped in the second half of 2023 while his velocity held, and Díaz's arm angle slid through 2025, before his 2026 elbow surgery.
 
 ### Pitch mix after surgery
 
@@ -206,4 +210,4 @@ Four of the seven matched or beat their pre-surgery velocity (deGrom settled abo
 
 ## Injured-list stints per player
 
-From the SQL database (`queries.sql`): Stanton 14, Sale 11, Judge, Hudson, and Correa 10, Trout, Acuña, Story, Buehler, and Robert 9, Harper, Bellinger, Cole, and deGrom 8, Strider 6, Miller, Crochet, and Alvarez 5, Ashby, Brash, and Ohtani 4, Alcántara, Skubal, and Naylor 3, Raleigh 1. This counts stints, not separate injuries, and leaves out injuries played through without a stint (such as Naylor's 2026 wrist).
+From the SQL database (`queries.sql`): Stanton 14, Sale 11, Judge, Hudson, and Correa 10, Trout, Acuña, Story, Buehler, and Robert 9, Harper, Bellinger, Cole, and deGrom 8, Strider 6, Miller, Crochet, and Alvarez 5, Ashby, Brash, Ohtani, and Díaz 4, Alcántara, Skubal, and Naylor 3, Raleigh 1. This counts stints, not separate injuries, and leaves out injuries played through without a stint (such as Naylor's 2026 wrist).

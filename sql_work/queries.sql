@@ -32,3 +32,44 @@ SELECT COUNT(DISTINCT i.player_name) AS players,
        SUM(julianday(i.return_date) - julianday(i.start_date)) AS days_out
 FROM injuries i
 JOIN batters b ON i.player_name = b.player_name;
+
+
+-- Healthy days between IL stints (LAG + CASE WHEN)
+-- Calendar days, including offseasons; first stint per player has no gap
+WITH gaps AS (
+    SELECT player_name,
+           start_date,
+           return_date,
+           julianday(start_date) - julianday(LAG(return_date) OVER (PARTITION BY player_name ORDER BY start_date)) AS healthy_days
+    FROM injuries
+)
+SELECT player_name,
+       start_date,
+       healthy_days,
+       CASE
+           WHEN healthy_days IS NULL THEN 'first stint'
+           WHEN healthy_days < 30 THEN 'quick re-injury'
+           WHEN healthy_days < 365 THEN 'within a year'
+           ELSE 'over a year'
+       END AS gap_type
+FROM gaps;
+
+-- Count of stints by gap type (check: first stint = number of players)
+WITH gaps AS (
+    SELECT player_name,
+           start_date,
+           return_date,
+           julianday(start_date) - julianday(LAG(return_date) OVER (PARTITION BY player_name ORDER BY start_date)) AS healthy_days
+    FROM injuries
+)
+SELECT CASE
+           WHEN healthy_days IS NULL THEN 'first stint'
+           WHEN healthy_days < 30 THEN 'quick re-injury'
+           WHEN healthy_days < 365 THEN 'within a year'
+           ELSE 'over a year'
+       END AS gap_type,
+       COUNT(*) AS stints
+FROM gaps
+GROUP BY gap_type
+ORDER BY stints DESC;
+
