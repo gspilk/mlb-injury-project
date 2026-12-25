@@ -33,3 +33,4 @@ Crochet pitched in relief through 2023, then moved to the rotation in 2024 and b
 ![Crochet four-seam velocity by date, start vs. relief](crochet_ff_velo_by_start.png)
 ![Crochet arm angle by date, start vs. relief](crochet_armangle_by_start.png)
 ![Crochet pitch mix](crochet_pitch_mix.png)
+![Crochet four-seam spin rate by season](crochet_ff_spinrate_by_season.png)

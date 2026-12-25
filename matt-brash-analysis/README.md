@@ -24,3 +24,7 @@ Brash is a reliever whose main pitch is his slider (about half of all pitches), 
 ![Brash pitch mix](mbrash_pitch_mix.png)
 ![Brash four-seam velocity by start](mbrash_velo_by_start.png)
 ![Brash slider whiff rate](mbrash_sliderswhiffrate_by_season.png)
+![Brash four-seam spin rate by season](mbrash_spinrate_by_season.png)
+![Brash slider spin rate by season](mbrash_sliderspinrate_by_season.png)
+![Brash arm angle by season](mbrash_armangle_by_season.png)
+![Brash whiff rate by season](mbrash_whiffrate_by_season.png)

@@ -20,3 +20,6 @@
 ![Skubal velocity by season](skubal_velo_by_season.png)
 ![Skubal velocity by start](skubal_velo_by_start.png)
 ![Skubal whiff rate](skubal_whiffrate_by_season.png)
+![Skubal arm angle by season](skubal_armangle_by_season.png)
+![Skubal spin rate by season](skubal_spinrate_by_season.png)
+![Skubal pitch mix](skubal_pitch_mix.png)

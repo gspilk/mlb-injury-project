@@ -41,3 +41,6 @@ He also had a shorter injured-list stint for the same elbow from May 12 to 31, s
 ![Miller velocity by season](bmiller_velo_by_season.png)
 ![Miller velocity by start](bmiller_velo_by_start.png)
 ![Miller whiff rate](bmiller_whiffrate_by_season.png)
+![Miller arm angle by season](bmiller_armangle_by_season.png)
+![Miller spin rate by season](bmiller_spinrate_by_season.png)
+![Miller pitch mix](bmiller_pitch_mix.png)

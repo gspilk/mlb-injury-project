@@ -29,3 +29,4 @@ Ohtani pitched in 2018, briefly in 2020, fully in 2021–2023, and returned in 2
 ![Ohtani four-seam velocity by date, full starts vs. short outings](ohtani_ff_velo_by_start.png)
 ![Ohtani four-seam spin rate](ohtani_ff_spinrate_by_season.png)
 ![Ohtani pitch mix](ohtani_pitch_mix.png)
+![Ohtani whiff rate by season](ohtani_whiffrate_by_season.png)

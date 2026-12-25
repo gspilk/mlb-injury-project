@@ -18,3 +18,6 @@
 ![Cole velocity by season](cole_velo_by_season.png)
 ![Cole velocity by start](cole_velo_by_start.png)
 ![Cole whiff rate](cole_whiffrate_by_season.png)
+![Cole arm angle by season](cole_armangle_by_season.png)
+![Cole spin rate by season](cole_spinrate_by_season.png)
+![Cole pitch mix](cole_pitch_mix.png)
