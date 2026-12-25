@@ -168,6 +168,7 @@ Not analyzed: Alvarez, Raleigh, Judge, and Stanton. MLB average is about 27 ft/s
 | Hudson | 97.0 (2021–2022) |
 | Sale | 97.0 (2010, relief, fastball); 96.0 as a starter (2026) |
 | Miller | 95.9 (2026) |
+| Bumgarner | 92.7 (2014–2015) |
 
 Brash's four-seam samples after surgery are too small to rank; his main pitch is his slider.
 
@@ -177,6 +178,7 @@ Brash's four-seam samples after surgery are too small to rank; his main pitch is
 |---|---|
 | Sale | 11.6 (2026; 9.1 in 2025) |
 | Díaz | 12.7 (2026; 16.7 in 2025) |
+| Bumgarner | 26.6 (2023; 24.5 in 2022) |
 | Hudson | 28.6 (2024) |
 | Brash | 30.4 (2026) |
 | deGrom | 32.1 (2026) |
@@ -206,21 +208,21 @@ Biggest changes: Crochet −25° (56.8 in 2021 → 32.1), Ohtani −13° (45.4 �
 
 Four of the seven matched or beat their pre-surgery velocity (deGrom settled about 1.5 mph lower, Buehler 1.2 lower, and Strider 2.1 lower), but six of the seven lost whiffs. Ohtani is the exception, and even his whiff rate stayed below his 2018 and 2022 peaks. Buehler and Strider got neither back, and Strider's whiff drop (9.7 points) is the largest. deGrom's, Ohtani's, and Buehler's "before" seasons were cut short by the injury (6, 23, and 12 outings); Strider's 2024 was only two starts, so his "before" season is 2023. All had Tommy John surgery except Strider, whose ligament was repaired with an internal brace.
 
-Díaz, whose surgery was on his knee, not his elbow, followed a similar path: his fastball went from 99.1 mph in 2022 to 97.2 in 2025 and his whiff rate from 47.8% to 38.0%, though his 2025 results were elite.
+Díaz, whose surgery was on his knee, not his elbow, followed a similar path: his fastball went from 99.1 mph in 2022 to 97.2 in 2025 and his whiff rate from 47.8% to 38.0%, though his 2025 results were elite. Bumgarner, who never had arm surgery, did too: his four-seamer averaged 91.4 mph in 2019 and 91.2 in 2022, after his 2020 back injury, but his whiff rate fell from 23.1% to 16.2%.
 
 ### Did velocity warn before an arm injury?
 
 | Warned (in-season velocity decline first) | Did not warn |
 |---|---|
-| Cole (late 2023), Brash (late 2023), Ohtani (2018 and 2023), Ashby (2022), Miller (while pitching hurt, 2025–2026), Strider (2024 and 2026), Díaz (2026) | deGrom, Alcántara (2023), Hudson (2021), Sale (2019), Crochet (once compared month to month), Buehler (2022, velocity rising) |
+| Cole (late 2023), Brash (late 2023), Ohtani (2018 and 2023), Ashby (2022), Miller (while pitching hurt, 2025–2026), Strider (2024 and 2026), Díaz (2026) | deGrom, Alcántara (2023), Hudson (2021), Sale (2019), Crochet (once compared month to month), Buehler (2022, velocity rising), Bumgarner (2021, velocity rising) |
 
-**Arm angle may be the better clue:** Alcántara's and Sale's both dropped noticeably in the weeks before their 2023 injuries, while their velocity held, and Buehler's slid from mid-2021 into 2022, with his lowest 2022 starts right before the injury. Strider's arm angle, spin, and ride all slipped in the second half of 2023 while his velocity held, and Díaz's arm angle slid through 2025, before his 2026 elbow surgery.
+**Arm angle may be the better clue:** Alcántara's and Sale's both dropped noticeably in the weeks before their 2023 injuries, while their velocity held, and Buehler's slid from mid-2021 into 2022, with his lowest 2022 starts right before the injury. Strider's arm angle, spin, and ride all slipped in the second half of 2023 while his velocity held, and Díaz's arm angle slid through 2025, before his 2026 elbow surgery. Bumgarner is a counterexample: his arm angle held steady before his 2021 shoulder injury and fell only after his return (28.0° to 23.6°). His 2020 velocity was already about 3 mph down in his first three starts, before his back injury, but that was a low start, not an in-season decline, so he is in neither column for 2020.
 
 ### Pitch mix after surgery
 
-- **Widened:** deGrom and Alcántara added or brought back pitches, Buehler went from about 53% four-seamers (2019–2020) to seven pitches with none above about a quarter (2026), and Strider from 67% four-seamers (2022) to 48% (2026), adding a curveball before his surgery.
+- **Widened:** deGrom and Alcántara added or brought back pitches, Buehler went from about 53% four-seamers (2019–2020) to seven pitches with none above about a quarter (2026), and Strider from 67% four-seamers (2022) to 48% (2026), adding a curveball before his surgery. Bumgarner, who had no surgery, went from 46–49% four-seamers (2015–2016) to 32–33% (2021–2023), throwing more curveballs and changeups.
 - **Narrowed:** Sale leaned on his slider (47.3% in 2025), Brash on his slider (about 60%), Ashby on his sinker (with a move to relief).
 
 ## Injured-list stints per player
 
-From the SQL database (`queries.sql`): Stanton 14, Bryant 13, Sale 11, Judge, Hudson, and Correa 10, Trout, Acuña, Story, Buehler, and Robert 9, Harper, Bellinger, Cole, and deGrom 8, Altuve 7, Strider 6, Miller, Crochet, and Alvarez 5, Ashby, Brash, Ohtani, and Díaz 4, Alcántara, Skubal, and Naylor 3, Raleigh 1. This counts stints, not separate injuries, and leaves out injuries played through without a stint (such as Naylor's 2026 wrist).
+From the SQL database (`queries.sql`): Stanton 14, Bryant 13, Sale 11, Judge, Hudson, and Correa 10, Trout, Acuña, Story, Buehler, and Robert 9, Harper, Bellinger, Cole, and deGrom 8, Altuve 7, Strider 6, Miller, Crochet, and Alvarez 5, Ashby, Brash, Ohtani, Díaz, and Bumgarner 4, Alcántara, Skubal, and Naylor 3, Raleigh 1. This counts stints, not separate injuries, and leaves out injuries played through without a stint (such as Naylor's 2026 wrist).
