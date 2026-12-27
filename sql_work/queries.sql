@@ -109,3 +109,9 @@ ORDER BY month;
 SELECT player_name, injury, start_date, strftime('%m', start_date) AS month
 FROM injuries
 WHERE player_name = 'Shohei Ohtani' OR strftime('%m', start_date) = '11';
+
+-- Check: player_name + start_date is unique in injuries (composite primary key); returns no rows.
+SELECT player_name, start_date, COUNT(*) AS rows_with_this_pair
+FROM injuries
+GROUP BY player_name, start_date
+HAVING rows_with_this_pair > 1;
