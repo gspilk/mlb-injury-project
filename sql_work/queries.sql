@@ -73,3 +73,39 @@ FROM gaps
 GROUP BY gap_type
 ORDER BY stints DESC;
 
+-- Players with 6+ stints and their average stint length (HAVING)
+SELECT player_name,
+       COUNT(*) AS stints,
+       ROUND(AVG(julianday(return_date) - julianday(start_date)), 1) AS avg_days
+FROM injuries
+GROUP BY player_name
+HAVING stints >= 6
+ORDER BY stints DESC;
+
+-- Check: match each injury to the pitchers and batters tables (LEFT JOIN).
+-- Pitchers show a name in pitcher_match, hitters in hitter_match, and Ohtani in both.
+SELECT i.player_name, i.start_date, strftime('%m', i.start_date) AS month,
+       p.player_name AS pitcher_match,
+       b.player_name AS hitter_match
+FROM injuries i
+LEFT JOIN pitchers p ON i.player_name = p.player_name
+LEFT JOIN batters b ON i.player_name = b.player_name;
+
+-- IL stints by the month they started, split into pitchers and hitters
+-- (strftime, two LEFT JOINs, CASE WHEN inside SUM).
+-- Total is 211; pitcher + hitter stints = 215 because Ohtani's 4 stints count in both.
+-- February, March, and November starts are mostly preseason or offseason placements, not new injuries.
+SELECT strftime('%m', i.start_date) AS month,
+       SUM(CASE WHEN p.player_name IS NOT NULL THEN 1 ELSE 0 END) AS pitcher_stints,
+       SUM(CASE WHEN b.player_name IS NOT NULL THEN 1 ELSE 0 END) AS hitter_stints,
+       COUNT(*) AS total_stints
+FROM injuries i
+LEFT JOIN pitchers p ON i.player_name = p.player_name
+LEFT JOIN batters b ON i.player_name = b.player_name
+GROUP BY month
+ORDER BY month;
+
+-- Self-check: Ohtani's stints (the 4 double-counted above) and the lone November stint (Skubal, 2022).
+SELECT player_name, injury, start_date, strftime('%m', start_date) AS month
+FROM injuries
+WHERE player_name = 'Shohei Ohtani' OR strftime('%m', start_date) = '11';
