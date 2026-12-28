@@ -2,7 +2,7 @@
 
 **Question:** How do MLB players' Statcast metrics change before and after an injury, and does getting velocity back mean a player is fully back?
 
-**Status:** In progress. 31 players so far (16 pitchers and 16 hitters; Shohei Ohtani counts as both), about 566,000 pitches, all loaded into a SQLite database. Each player has his own page (linked below), cross-player rankings are in [COMPARISONS.md](COMPARISONS.md), and full data caveats are in [LIMITATIONS.md](LIMITATIONS.md).
+**Status:** In progress. 32 players so far (17 pitchers and 16 hitters; Shohei Ohtani counts as both), about 588,000 pitches, all loaded into a SQLite database. Each player has his own page (linked below), cross-player rankings are in [COMPARISONS.md](COMPARISONS.md), and full data caveats are in [LIMITATIONS.md](LIMITATIONS.md).
 
 ## Key findings so far
 
@@ -32,6 +32,7 @@
 | [Edwin Díaz](edwin-diaz-analysis/README.md) | right patellar tendon tear 2023, shoulder 2024, elbow loose bodies and neck 2026; reliever |
 | [Madison Bumgarner](madison-bumgarner-analysis/README.md) | bruised ribs and sprained shoulder 2017, broken pitching hand 2018, back 2020, shoulder 2021 |
 | [Shane McClanahan](shane-mcclanahan-analysis/README.md) | lower back 2021, shoulder 2022, mid-back and forearm 2023, Tommy John surgery (missed 2024), triceps nerve (missed 2025), mid-back and forearm 2026 |
+| [Blake Snell](blake-snell-analysis/README.md) | shoulder 2018, toe and elbow loose bodies 2019, groin 2021, adductor 2022, adductor and groin 2024, shoulder 2025, shoulder and elbow surgery 2026 |
 
 | Hitter | Injuries covered |
 |---|---|
@@ -54,7 +55,7 @@
 
 ### Pitchers at a glance
 
-All sixteen had arm, shoulder, or core injuries (Hudson also had two knee injuries, Buehler a hip injury, Strider a hamstring strain, Díaz a torn patellar tendon, and Bumgarner a broken pitching hand), with different outcomes:
+All seventeen had arm, shoulder, or core injuries (Hudson also had two knee injuries, Buehler a hip injury, Strider a hamstring strain, Díaz a torn patellar tendon, and Bumgarner a broken pitching hand), with different outcomes:
 
 - **Cole** got his velocity back but kept losing spin, arm angle, and swing-and-misses.
 - **Skubal** came back better on nearly every measure.
@@ -72,12 +73,13 @@ All sixteen had arm, shoulder, or core injuries (Hudson also had two knee injuri
 - **Díaz** lost about 2 mph and much of his slider's bite after a knee injury, not an arm injury, yet pitched like an elite closer again in 2025; his arm angle slid and his velocity dipped before his 2026 elbow surgery.
 - **Bumgarner** came back about 2 mph slower after both a 2017 dirt bike accident and a 2021 shoulder injury, recovering by late September each time; his velocity returned after his 2020 back injury, but his whiffs did not, and he threw his four-seamer less as it declined.
 - **McClanahan** came back from Tommy John surgery about 1.2 mph slower with his spin intact, but his whiff rate fell 6 points, led by his changeup; his velocity peaked right before his elbow injury, while his slider lost spin and whiffs that season.
+- **Snell** kept his velocity through ten injured-list stints and threw his hardest in 2026, the year of his elbow surgery; his injuries cost him starts more than stuff, and his whiffs dipped mainly in 2021–2022, when his curveball lost spin.
 
-Takeaways so far: **no single number (velocity or spin) is a reliable sign that a pitcher is fully recovered**, and **season averages can hide an injury** that a by-start or by-month view makes obvious. Cole and Brash also both showed velocity declining during the season before their elbow injuries, Ashby's fell during 2022 before his shoulder surgery, and Ohtani's fell before both of his elbow injuries (but not before his 2026 knee and biceps injuries). A steady in-season velocity decline looks like a pattern worth watching, though Crochet, deGrom, Alcántara, and Sale show it does not always appear (deGrom, Alcántara, and McClanahan were throwing their hardest right before their elbow injuries, as was Hudson before his 2021 elbow stint, and Sale's velocity was steady before his 2019 elbow stint). Arm angle may be a better clue: both Alcántara's and Sale's dropped noticeably in the weeks before their 2023 injuries, and Buehler's slid for most of a year before his 2022 elbow injury while his velocity rose. Strider's arm angle, spin, and ride all slipped in the second half of 2023, before his 2024 elbow injury, while his velocity held, though his velocity did drop in his two 2024 starts. Díaz's arm angle slid through 2025, before his 2026 elbow surgery, while his results were excellent. Bumgarner's velocity and arm angle both held steady before his 2021 shoulder injury, even though he said it had bothered him for weeks; his arm angle fell only after he returned. Hudson's 2012 fastball sat about 1.5 mph lower after a shoulder stint, before his first elbow injury, and Sale's never rebuilt after his 2018 shoulder stints, the season before his Tommy John surgery. Several pitchers also lost whiffs on their main breaking ball after surgery (Brash's slider, deGrom's slider, Alcántara's cutter), as Díaz's slider did after his knee injury, though Hudson's slider improved years after his and Sale's held its whiffs, and deGrom and Alcántara both widened their pitch mix on return. Better fastball traits also did not guarantee more swings and misses (Cole, Ohtani, deGrom, Alcántara, Sale). **Context matters too:** comparing starts with relief appearances, or April with a full season, can make a pitcher look healthier or weaker than he is. Ashby and Crochet also show opposite role changes: the reliever simplified his arsenal, the new starter expanded his. Hudson, another starter turned reliever, simplified like Ashby. Sale, who went from reliever to starter early in his career, narrowed his arsenal after surgery, toward his slider.
+Takeaways so far: **no single number (velocity or spin) is a reliable sign that a pitcher is fully recovered**, and **season averages can hide an injury** that a by-start or by-month view makes obvious. Cole and Brash also both showed velocity declining during the season before their elbow injuries, Ashby's fell during 2022 before his shoulder surgery, and Ohtani's fell before both of his elbow injuries (but not before his 2026 knee and biceps injuries). A steady in-season velocity decline looks like a pattern worth watching, though Crochet, deGrom, Alcántara, Sale, and Snell show it does not always appear (deGrom, Alcántara, and McClanahan were throwing their hardest right before their elbow injuries, as was Hudson before his 2021 elbow stint, and Sale's velocity was steady before his 2019 elbow stint). Arm angle may be a better clue: both Alcántara's and Sale's dropped noticeably in the weeks before their 2023 injuries, and Buehler's slid for most of a year before his 2022 elbow injury while his velocity rose. Strider's arm angle, spin, and ride all slipped in the second half of 2023, before his 2024 elbow injury, while his velocity held, though his velocity did drop in his two 2024 starts. Díaz's arm angle slid through 2025, before his 2026 elbow surgery, while his results were excellent. Bumgarner's velocity and arm angle both held steady before his 2021 shoulder injury, even though he said it had bothered him for weeks; his arm angle fell only after he returned. Hudson's 2012 fastball sat about 1.5 mph lower after a shoulder stint, before his first elbow injury, and Sale's never rebuilt after his 2018 shoulder stints, the season before his Tommy John surgery. Several pitchers also lost whiffs on their main breaking ball after surgery (Brash's slider, deGrom's slider, Alcántara's cutter), as Díaz's slider did after his knee injury, though Hudson's slider improved years after his and Sale's held its whiffs, and deGrom and Alcántara both widened their pitch mix on return. Better fastball traits also did not guarantee more swings and misses (Cole, Ohtani, deGrom, Alcántara, Sale). **Context matters too:** comparing starts with relief appearances, or April with a full season, can make a pitcher look healthier or weaker than he is. Ashby and Crochet also show opposite role changes: the reliever simplified his arsenal, the new starter expanded his. Hudson, another starter turned reliever, simplified like Ashby. Sale, who went from reliever to starter early in his career, narrowed his arsenal after surgery, toward his slider.
 
 ## Data
 
-Pitch-level data from [Baseball Savant](https://baseballsavant.mlb.com/) Statcast Search, downloaded as CSV (about 3,000–35,600 pitches per pitcher, with deGrom's covering 2014–2026, Hudson's 2009–2024, Sale's 2010–2026, Buehler's 2017–2026, Strider's 2021–2026, Díaz's 2016–2026, Bumgarner's 2009–2023, and McClanahan's 2021–2026, with no 2024–2025; about 9,500–33,900 pitches per hitter; Trout's and Harper's cover their full careers, from 2011 and 2012, Judge's from 2016, Stanton's from 2010, Bellinger's from 2017, Story's from 2016, Naylor's from 2019, Correa's from 2015, Robert's from 2020, Altuve's from 2011, Bryant's 2015–2025, and Albies's from 2017). Sprint speed comes from Baseball Savant's Sprint Speed leaderboard, downloaded one season at a time. Raw CSVs are not included in this repo. Injured-list dates come from each player's MLB.com transaction log, with MLB.com news filling in where the log was incomplete.
+Pitch-level data from [Baseball Savant](https://baseballsavant.mlb.com/) Statcast Search, downloaded as CSV (about 3,000–35,600 pitches per pitcher, with deGrom's covering 2014–2026, Hudson's 2009–2024, Sale's 2010–2026, Buehler's 2017–2026, Strider's 2021–2026, Díaz's 2016–2026, Bumgarner's 2009–2023, McClanahan's 2021–2026, with no 2024–2025, and Snell's 2016–2026; about 9,500–33,900 pitches per hitter; Trout's and Harper's cover their full careers, from 2011 and 2012, Judge's from 2016, Stanton's from 2010, Bellinger's from 2017, Story's from 2016, Naylor's from 2019, Correa's from 2015, Robert's from 2020, Altuve's from 2011, Bryant's 2015–2025, and Albies's from 2017). Sprint speed comes from Baseball Savant's Sprint Speed leaderboard, downloaded one season at a time. Raw CSVs are not included in this repo. Injured-list dates come from each player's MLB.com transaction log, with MLB.com news filling in where the log was incomplete.
 
 Data: Baseball Savant / MLB Statcast. This project is non-commercial.
 
@@ -113,10 +115,10 @@ To compare players in one place, I loaded the same CSVs into a SQLite database (
 | Table | Rows | Contents |
 |---|---|---|
 | `pitchesforbatter` | 335,788 | Every pitch to the sixteen hitters, with a `batter_name` column |
-| `pitchesforpitcher` | 230,660 | Every pitch by the sixteen pitchers, with a `pitcher_name` column |
+| `pitchesforpitcher` | 251,761 | Every pitch by the seventeen pitchers, with a `pitcher_name` column |
 | `batters` | 16 | Player name and batting side (Raleigh and Albies are switch-hitters) |
-| `pitchers` | 16 | Player name and throwing hand |
-| `injuries` | 218 | One row per MLB injured-list stint: injury, start date, return date, and source |
+| `pitchers` | 17 | Player name and throwing hand |
+| `injuries` | 228 | One row per MLB injured-list stint: injury, start date, return date, and source |
 
 Ohtani appears in both player tables, and his injuries join to both. I built the `injuries` table by hand from each player's MLB.com transaction log, using these rules:
 
@@ -126,10 +128,10 @@ Ohtani appears in both player tables, and his injuries join to both. I built the
 
 **Queries so far** (in `queries.sql`):
 
-- **IL stints per player:** Stanton had the most (14), then Bryant (13), Sale (11), Hudson, Judge, and Correa (10 each), Trout, Acuña, Story, Buehler, and Robert (9 each) and Harper, Bellinger, Cole, deGrom, and McClanahan (8 each), and Altuve and Albies (7 each); Raleigh had 1. This counts stints, not separate injuries, since some injuries span two stints.
+- **IL stints per player:** Stanton had the most (14), then Bryant (13), Sale (11), Hudson, Judge, Correa, and Snell (10 each), Trout, Acuña, Story, Buehler, and Robert (9 each) and Harper, Bellinger, Cole, deGrom, and McClanahan (8 each), and Altuve and Albies (7 each); Raleigh had 1. This counts stints, not separate injuries, since some injuries span two stints.
 - **Days on the injured list per player** (`julianday` date math) and **stints and days by pitchers vs. hitters** (two joins). Day totals include offseason days when a player was activated after the season.
 - **Healthy days between stints** (a `LAG` window function inside a `WITH` block, labeled short, within a year, or over a year with `CASE WHEN`), plus a count of stints by label.
-- **Stints by throwing hand (first join, `injuries` with `pitchers`):** the 6 left-handers had 35 stints (5.8 per pitcher) and the 10 right-handers 61 (6.1 per pitcher). These players were chosen because they were hurt, so this describes this group, not pitchers in general.
+- **Stints by throwing hand (first join, `injuries` with `pitchers`):** the 7 left-handers had 45 stints (6.4 per pitcher) and the 10 right-handers 61 (6.1 per pitcher). These players were chosen because they were hurt, so this describes this group, not pitchers in general.
 
 ## Limitations
 
