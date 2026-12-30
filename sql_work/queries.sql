@@ -93,7 +93,6 @@ LEFT JOIN batters b ON i.player_name = b.player_name;
 
 -- IL stints by the month they started, split into pitchers and hitters
 -- (strftime, two LEFT JOINs, CASE WHEN inside SUM).
--- Total is 211; pitcher + hitter stints = 215 because Ohtani's 4 stints count in both.
 -- February, March, and November starts are mostly preseason or offseason placements, not new injuries.
 SELECT strftime('%m', i.start_date) AS month,
        SUM(CASE WHEN p.player_name IS NOT NULL THEN 1 ELSE 0 END) AS pitcher_stints,
@@ -115,3 +114,23 @@ SELECT player_name, start_date, COUNT(*) AS rows_with_this_pair
 FROM injuries
 GROUP BY player_name, start_date
 HAVING rows_with_this_pair > 1;
+
+-- player_name, injury, start_date, return_date, source
+
+-- Most recent IL stint per player (ROW_NUMBER in a subquery)
+SELECT *
+FROM(
+    SELECT player_name, injury, start_date,
+           ROW_NUMBER() OVER (PARTITION BY player_name ORDER BY start_date DESC) AS rn
+    FROM injuries
+    )ranked
+WHERE rn = 1
+ORDER BY start_date DESC;
+
+-- Hamstring stints per player (LIKE with wildcards)
+SELECT player_name, COUNT(*) as hamstring_count
+FROM injuries
+WHERE injury LIKE '%hamstring%'
+GROUP BY player_name 
+ORDER BY hamstring_count DESC;
+
