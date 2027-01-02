@@ -2,15 +2,15 @@
 
 **Question:** How do MLB players' Statcast metrics change before and after an injury, and does getting velocity back mean a player is fully back?
 
-**Status:** In progress. 34 players so far (18 pitchers and 17 hitters; Shohei Ohtani counts as both), about 628,000 pitches, all loaded into a SQLite database. Each player has his own page (linked below), cross-player rankings are in [COMPARISONS.md](COMPARISONS.md), and full data caveats are in [LIMITATIONS.md](LIMITATIONS.md).
+**Status:** In progress. 35 players so far (18 pitchers and 18 hitters; Shohei Ohtani counts as both), about 659,000 pitches, all loaded into a SQLite database. Each player has his own page (linked below), cross-player rankings are in [COMPARISONS.md](COMPARISONS.md), and full data caveats are in [LIMITATIONS.md](LIMITATIONS.md).
 
 ## Key findings so far
 
 - **Getting velocity back did not mean getting swing-and-misses back.** Of eight pitchers compared before and after elbow surgery, four matched or beat their old velocity, but seven of the eight lost whiffs ([details](COMPARISONS.md)). Díaz lost about 2 mph and 10 whiff points after a knee injury, and Bumgarner got his velocity back after back and shoulder injuries but lost about 7 whiff points.
 - **Arm angle often moved before velocity did.** Alcántara's and Sale's arm angles dropped in the weeks before their 2023 injuries, Buehler's slid for most of a year before his 2022 elbow injury, Strider's slipped along with his spin and ride in the second half of 2023, and Díaz's slid through 2025, while their velocity held or rose.
 - **Season averages can hide an injury** that a by-start, by-month, or before/after view makes obvious, and comparing relief outings with starts, or April with a full season, can make a player look healthier or weaker than he is.
-- **Leg injuries usually cost hitters speed for good.** Acuña (two ACL tears), Naylor (ankle fracture), Bellinger (fibula fracture), Kris Bryant (foot and heel injuries, with a failing back), and Ozzie Albies (foot fracture) each stepped down and stayed down, Bryant by the most (3.2 ft/s); Luis Robert Jr. is the exception, back to his rookie speed after a hip flexor tear, and Jose Altuve's speed held through two hamstring strains, while Ketel Marte's two hamstring seasons were his two slowest.
-- **Hitters often changed their swing or approach after major injuries.** Ohtani, Acuña, and Harper hit more ground balls or lower launch angles the season after, then recovered, while Story and Correa kept flattening and Bryant flattened after a 2023 heel injury that his season average hid; Harper, Bellinger, and Story chased more, and Robert chased less. Albies kept making contact after a 2024 wrist fracture but lost power every season after it, and batted only right-handed for the rest of that season. Marte is the opposite case: his injuries never showed in his swing, and his bat got faster every season from 2023 to 2026.
+- **Leg injuries usually cost hitters speed for good.** Acuña (two ACL tears), Naylor (ankle fracture), Bellinger (fibula fracture), Kris Bryant (foot and heel injuries, with a failing back), and Ozzie Albies (foot fracture) each stepped down and stayed down, Bryant by the most (3.2 ft/s); Luis Robert Jr. is the exception, back to his rookie speed after a hip flexor tear, Jose Altuve's speed held through two hamstring strains, and Christian Yelich's top speed held through a fractured kneecap and back surgery, declining slowly with age, while Ketel Marte's two hamstring seasons were his two slowest.
+- **Hitters often changed their swing or approach after major injuries.** Ohtani, Acuña, and Harper hit more ground balls or lower launch angles the season after, then recovered, while Story and Correa kept flattening and Bryant flattened after a 2023 heel injury that his season average hid; Harper, Bellinger, and Story chased more, and Robert chased less. Albies kept making contact after a 2024 wrist fracture but lost power every season after it, and batted only right-handed for the rest of that season. Marte is the opposite case: his injuries never showed in his swing, and his bat got faster every season from 2023 to 2026. Yelich's biggest slump (2020) came before his back injuries, with the best contact of his career but a doubled fastball whiff rate; the back injuries later cost him about 1 mph of exit velocity, not bat speed.
 
 ## Players
 
@@ -54,6 +54,7 @@
 | [Kris Bryant](kris-bryant-analysis/README.md) | shoulder 2018, finger 2020, back and foot 2022, heel and finger 2023, back and ribs 2024, lumbar degenerative disc disease 2025–2026 |
 | [Ozzie Albies](ozzie-albies-analysis/README.md) | wrist 2020, foot fracture (surgery) and pinky fracture 2022, hamstring 2023, toe and wrist fractures 2024, hamate fracture 2025 |
 | [Ketel Marte](ketel-marte-analysis/README.md) | thumb and mononucleosis 2016, back 2019, wrist 2020, both hamstrings 2021, undisclosed 2022, ankle 2024, hamstring 2025, knee 2026 |
+| [Christian Yelich](christian-yelich-analysis/README.md) | back 2014 and 2015, knee 2015, oblique 2018, kneecap fracture 2019, back 2021, back 2024 (season-ending surgery), groin 2026 |
 
 ### Pitchers at a glance
 
@@ -82,7 +83,7 @@ Takeaways so far: **no single number (velocity or spin) is a reliable sign that 
 
 ## Data
 
-Pitch-level data from [Baseball Savant](https://baseballsavant.mlb.com/) Statcast Search, downloaded as CSV (about 3,000–35,600 pitches per pitcher, with deGrom's covering 2014–2026, Hudson's 2009–2024, Sale's 2010–2026, Buehler's 2017–2026, Strider's 2021–2026, Díaz's 2016–2026, Bumgarner's 2009–2023, McClanahan's 2021–2026, with no 2024–2025, Snell's 2016–2026, and Fried's 2017–2026; about 9,500–33,900 pitches per hitter; Trout's and Harper's cover their full careers, from 2011 and 2012, Judge's from 2016, Stanton's from 2010, Bellinger's from 2017, Story's from 2016, Naylor's from 2019, Correa's from 2015, Robert's from 2020, Altuve's from 2011, Bryant's 2015–2025, Albies's from 2017, and Marte's from 2015). Sprint speed comes from Baseball Savant's Sprint Speed leaderboard, downloaded one season at a time. Raw CSVs are not included in this repo. Injured-list dates come from each player's MLB.com transaction log, with MLB.com news filling in where the log was incomplete.
+Pitch-level data from [Baseball Savant](https://baseballsavant.mlb.com/) Statcast Search, downloaded as CSV (about 3,000–35,600 pitches per pitcher, with deGrom's covering 2014–2026, Hudson's 2009–2024, Sale's 2010–2026, Buehler's 2017–2026, Strider's 2021–2026, Díaz's 2016–2026, Bumgarner's 2009–2023, McClanahan's 2021–2026, with no 2024–2025, Snell's 2016–2026, and Fried's 2017–2026; about 9,500–33,900 pitches per hitter; Trout's and Harper's cover their full careers, from 2011 and 2012, Judge's from 2016, Stanton's from 2010, Bellinger's from 2017, Story's from 2016, Naylor's from 2019, Correa's from 2015, Robert's from 2020, Altuve's from 2011, Bryant's 2015–2025, Albies's from 2017, Marte's from 2015, and Yelich's from 2013). Sprint speed comes from Baseball Savant's Sprint Speed leaderboard, downloaded one season at a time. Raw CSVs are not included in this repo. Injured-list dates come from each player's MLB.com transaction log, with MLB.com news filling in where the log was incomplete.
 
 Data: Baseball Savant / MLB Statcast. This project is non-commercial.
 
@@ -117,11 +118,11 @@ To compare players in one place, I loaded the same CSVs into a SQLite database (
 
 | Table | Rows | Contents |
 |---|---|---|
-| `pitchesforbatter` | 357,419 | Every pitch to the seventeen hitters, with a `batter_name` column |
+| `pitchesforbatter` | 388,511 | Every pitch to the eighteen hitters, with a `batter_name` column (duplicate rows removed) |
 | `pitchesforpitcher` | 270,536 | Every pitch by the eighteen pitchers, with a `pitcher_name` column |
-| `batters` | 17 | Player name and batting side (Raleigh, Albies, and Marte are switch-hitters) |
+| `batters` | 18 | Player name and batting side (Raleigh, Albies, and Marte are switch-hitters) |
 | `pitchers` | 18 | Player name and throwing hand |
-| `injuries` | 251 | One row per MLB injured-list stint (plus one season-ending shutdown with no stint, Marte's 2019 back): injury, start date, return date, and source |
+| `injuries` | 261 | One row per MLB injured-list stint (plus two season-ending injuries with no stint, Marte's 2019 back and Yelich's 2019 kneecap fracture): injury, start date, return date, and source |
 
 Ohtani appears in both player tables, and his injuries join to both. I built the `injuries` table by hand from each player's MLB.com transaction log, using these rules:
 
@@ -131,7 +132,7 @@ Ohtani appears in both player tables, and his injuries join to both. I built the
 
 **Queries so far** (in `queries.sql`):
 
-- **IL stints per player:** Stanton had the most (14), then Bryant and Fried (13 each), Sale (11), Hudson, Judge, Correa, Snell, and Marte (10 each), Trout, Acuña, Story, Buehler, and Robert (9 each) and Harper, Bellinger, Cole, deGrom, and McClanahan (8 each), and Altuve and Albies (7 each); Raleigh had 1. This counts stints, not separate injuries, since some injuries span two stints.
+- **IL stints per player:** Stanton had the most (14), then Bryant and Fried (13 each), Sale (11), Hudson, Judge, Correa, Snell, Marte, and Yelich (10 each), Trout, Acuña, Story, Buehler, and Robert (9 each) and Harper, Bellinger, Cole, deGrom, and McClanahan (8 each), and Altuve and Albies (7 each); Raleigh had 1. This counts stints, not separate injuries, since some injuries span two stints.
 - **Days on the injured list per player** (`julianday` date math) and **stints and days by pitchers vs. hitters** (two joins). Day totals include offseason days when a player was activated after the season.
 - **Healthy days between stints** (a `LAG` window function inside a `WITH` block, labeled short, within a year, or over a year with `CASE WHEN`), plus a count of stints by label.
 - **Stints by throwing hand (first join, `injuries` with `pitchers`):** the 8 left-handers had 58 stints (7.3 per pitcher) and the 10 right-handers 61 (6.1 per pitcher). These players were chosen because they were hurt, so this describes this group, not pitchers in general.

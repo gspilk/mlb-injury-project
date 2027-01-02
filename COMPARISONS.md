@@ -21,15 +21,16 @@ Averages include all tracked swings, so they run slightly below Baseball Savant'
 | 9 | Carlos Correa | 71.9–73.5 (73.5–75.0) |
 | 10 | Mike Trout | 71.9–73.2 (2024–2026) |
 | 11 | Ketel Marte | 71.3–73.4 (73.1–74.9) |
-| 12 | Trevor Story | 69.1–69.8 (71.0–71.1) |
-| 13 | Josh Naylor | 71.0–71.5 in 2023–2024, 67.9–68.6 in 2025–2026 (70.1–70.9) |
-| 14 | Kris Bryant | 67.8–68.8 (69.3–71.0) |
-| 15 | Cody Bellinger | 67.4–68.7 (69.0–70.2) |
-| 16 | Ozzie Albies | 66.8–68.5 (68.8–70.1) |
-| 17 | Jose Altuve | competitive only: 68.6–70.5 |
+| 12 | Christian Yelich | 71.3–72.1 (73.2–73.7) |
+| 13 | Trevor Story | 69.1–69.8 (71.0–71.1) |
+| 14 | Josh Naylor | 71.0–71.5 in 2023–2024, 67.9–68.6 in 2025–2026 (70.1–70.9) |
+| 15 | Kris Bryant | 67.8–68.8 (69.3–71.0) |
+| 16 | Cody Bellinger | 67.4–68.7 (69.0–70.2) |
+| 17 | Ozzie Albies | 66.8–68.5 (68.8–70.1) |
+| 18 | Jose Altuve | competitive only: 68.6–70.5 |
 
 - **Bat speed and contact are separate skills.** Altuve, Albies, Bellinger, and Naylor have the slowest bats here; Altuve, Bellinger, and Naylor also have the three lowest whiff rates (below), and Albies is in the top half. Albies has the slowest bat on all swings; Altuve is ranked last on his competitive-swing figure, the only one computed for him (68.6–70.5, close to Albies's 68.8–70.1).
-- **Most declined with age**, but Naylor's dropped about 2.5 mph in a single offseason (2024–25), before any reported injury, and Robert's dipped in his 2024 hip-injury season, then reached its fastest in 2026. Marte's went the other way, rising every season from age 29 to 32 (competitive 73.1 to 74.9), including his 2025 hamstring season.
+- **Most declined with age**, but Naylor's dropped about 2.5 mph in a single offseason (2024–25), before any reported injury, and Robert's dipped in his 2024 hip-injury season, then reached its fastest in 2026. Marte's went the other way, rising every season from age 29 to 32 (competitive 73.1 to 74.9), including his 2025 hamstring season. Yelich's held flat (competitive 73.2–73.7) through his 2024 back surgery.
 
 ### Swing length (feet)
 
@@ -47,6 +48,7 @@ Averages include all tracked swings, so they run slightly below Baseball Savant'
 | Naylor | 7.4–7.6 |
 | Trout | about 7.4 |
 | Acuña | 7.3–7.5 |
+| Yelich | 7.3–7.5 |
 | Harper | 7.2–7.3 |
 | Correa | 7.2 (every season) |
 | Story | 7.1–7.3 |
@@ -61,6 +63,7 @@ Averages include all tracked swings, so they run slightly below Baseball Savant'
 | Ohtani | 95.7 (2024) | 23.5% (2025) |
 | Alvarez | 95.2 (2022) | 21.0% (2022) |
 | Acuña | 94.7 (2023) | 20.3% (2021) |
+| Yelich | 94.0 (2020, 60-game season) | 15.8% (2019) |
 | Trout | 93.7 (2020) | 19.7% (2022) |
 | Marte | 93.7 (2024) | 13.5% (2025) |
 | Harper | 91.8 (2019) | 18.1% (2021) |
@@ -87,6 +90,7 @@ Seasons with tiny samples are left out (Alvarez's 2020, 7 batted balls; Stanton'
 | Trout | 16.1% (2018) |
 | Acuña | 17.0% (2023) |
 | Alvarez | 17.2% (2026) |
+| Yelich | 17.6% (2014, PITCHf/x); 20.4% in 2015 and 2024 |
 | Albies | 18.5% (2023) |
 | Correa | 19.6% (2021; 18.6% in 86 games in 2024) |
 | Harper | 20.9% (2016) |
@@ -97,7 +101,7 @@ Seasons with tiny samples are left out (Alvarez's 2020, 7 batted balls; Stanton'
 | Raleigh | 28.0% (2024) |
 | Stanton | 29.5% (2017) |
 
-Trout's and Harper's seasons before 2015 are not in their season tables, so their best years may be earlier. Altuve's 2011–2014 whiff rates come from PITCHf/x tracking.
+Trout's and Harper's seasons before 2015 are not in their season tables, so their best years may be earlier. Altuve's 2011–2014 and Yelich's 2013–2014 whiff rates come from PITCHf/x tracking.
 
 ### Highest chase rate in a season
 
@@ -118,11 +122,13 @@ Trout's and Harper's seasons before 2015 are not in their season tables, so thei
 | Bryant | 31.1% (2024, 37 games); 29.5% in 2018 |
 | Alvarez | 30.6% (2024) |
 | Acuña | 28.6% (2026) |
+| Yelich | 28.0% (2019) |
 | Trout | 22.6% (2022; 2015 on) |
 
 - **Three hitters chased more after their injuries and never came back down:** Harper (25% → 32–35% after his 2022 elbow injury), Bellinger (23–24.5% → 30–32% after 2021), and Story (about 27–29% → 30–43% from 2021 on, rising gradually).
 - **Robert went the other way:** he chased 39.5–43.3% in 2020–2023 and 32.6–35.8% after his 2024 hip injury.
 - **Naylor has always chased a lot** (30.7–39.6% every season), so his chasing is an approach, not an injury sign.
+- **Yelich chased less when he struggled:** his two lowest chase rates (17.8% and 18.0%) came in his 2020–2021 slump, when his whiffs came on fastballs, not bad pitches.
 
 ### Sprint speed (ft/s)
 
@@ -141,10 +147,11 @@ Trout's and Harper's seasons before 2015 are not in their season tables, so thei
 | Bryant | 28.9 (2017) | 25.7 (2024, 39 runs; no 2026 season) | −3.2 (−2.5 to 2023) |
 | Albies | 28.7 (2017–2018) | 27.1 | −1.6 |
 | Marte | 29.2 (2017) | 26.8 | −2.4 (−2.6 to 2025) |
+| Yelich | 28.9 (2016) | 27.5 | −1.4 |
 
 Not analyzed: Alvarez, Raleigh, Judge, and Stanton. MLB average is about 27 ft/s.
 
-- **The biggest drops followed leg injuries:** Bryant (plantar fasciitis in 2022 and a heel bruise in 2023, on top of back trouble), Acuña (two ACL tears), Naylor (ankle fracture), Bellinger (fibula fracture), and Albies (foot fracture, 28.4 to 27.5 in 2022), each with a step down right after the injury. Bryant's fell every season from 2021 to 2024 (27.9, 27.3, 26.4, 25.7). Harper's injuries were mostly to his arms and hands, and his speed held. Robert is the exception: he dipped to 27.9–28.0 after his 2021 hip flexor tear, then returned to 28.7–29.0 despite another hip strain and three hamstring stints. Altuve's speed also held through two hamstring strains (28.0–28.6 in 2015–2022) before stepping down to about 27 at age 33. Marte's did not: his two hamstring seasons (2021 and 2025) were his two slowest (26.8 and 26.6), with a rebound to 27.7 in healthy 2023 between them.
+- **The biggest drops followed leg injuries:** Bryant (plantar fasciitis in 2022 and a heel bruise in 2023, on top of back trouble), Acuña (two ACL tears), Naylor (ankle fracture), Bellinger (fibula fracture), and Albies (foot fracture, 28.4 to 27.5 in 2022), each with a step down right after the injury. Bryant's fell every season from 2021 to 2024 (27.9, 27.3, 26.4, 25.7). Harper's injuries were mostly to his arms and hands, and his speed held. Robert is the exception: he dipped to 27.9–28.0 after his 2021 hip flexor tear, then returned to 28.7–29.0 despite another hip strain and three hamstring stints. Altuve's speed also held through two hamstring strains (28.0–28.6 in 2015–2022) before stepping down to about 27 at age 33. Marte's did not: his two hamstring seasons (2021 and 2025) were his two slowest (26.8 and 26.6), with a rebound to 27.7 in healthy 2023 between them. Yelich's top speed held at 28.1–28.5 through his 2019 kneecap fracture and two back injuries, declining slowly (28.9 in 2016 to 27.5 in 2026), but his home-to-first time slowed by about 0.2 seconds after 2019 (4.16 to 4.37) and never recovered.
 - **Speed did not explain stolen bases.** Ohtani (59 in 2024), Story (31 in 2025), and Naylor (30 in 2025 and 2026, at about 24.4 ft/s) all stole more after the 2023 rule changes, without getting faster.
 
 ### Swing flattening after a major injury
@@ -161,6 +168,7 @@ Not analyzed: Alvarez, Raleigh, Judge, and Stanton. MLB average is about 27 ft/s
 | Albies | Foot fracture (2022), wrist fracture (2024) | No flattening (ground balls 35.5–41.3% every season); his popups rose to 10.9% in 2025, after the wrist |
 | Marte | Hamstring strains (2021, 2025) | The opposite: launch angle 4.6° → 13.6° after his second 2021 return, and his lowest ground-ball rate (40.8%) in 2025 |
 | Bryant | Heel bruise (2023) | Ground-ball rate 33.3% → 46.8% after his June 30 return, while healthy 2019 and 2021 showed no change; his season average (37.9%) hid it |
+| Yelich | Back strains (2021) | No new flattening: his one lift season was 2019 (42.8% ground balls), before his back injuries; he was back at 51.6–59.1% from 2020 on |
 | Alvarez, Raleigh | Knee surgery; oblique strains | No flattening |
 
 ## Pitchers
@@ -247,4 +255,4 @@ Díaz, whose surgery was on his knee, not his elbow, followed a similar path: hi
 
 ## Injured-list stints per player
 
-From the SQL database (`queries.sql`): Stanton 14, Bryant and Fried 13, Sale 11, Judge, Hudson, Correa, Snell, and Marte 10, Trout, Acuña, Story, Buehler, and Robert 9, Harper, Bellinger, Cole, deGrom, and McClanahan 8, Altuve and Albies 7, Strider 6, Miller, Crochet, and Alvarez 5, Ashby, Brash, Ohtani, Díaz, and Bumgarner 4, Alcántara, Skubal, and Naylor 3, Raleigh 1. This counts stints, not separate injuries, and leaves out injuries played through without a stint (such as Naylor's 2026 wrist). Marte's 10 include his 2019 season-ending back shutdown, which had no stint but ended his season.
+From the SQL database (`queries.sql`): Stanton 14, Bryant and Fried 13, Sale 11, Judge, Hudson, Correa, Snell, Marte, and Yelich 10, Trout, Acuña, Story, Buehler, and Robert 9, Harper, Bellinger, Cole, deGrom, and McClanahan 8, Altuve and Albies 7, Strider 6, Miller, Crochet, and Alvarez 5, Ashby, Brash, Ohtani, Díaz, and Bumgarner 4, Alcántara, Skubal, and Naylor 3, Raleigh 1. This counts stints, not separate injuries, and leaves out injuries played through without a stint (such as Naylor's 2026 wrist). Marte's 10 include his 2019 season-ending back shutdown, and Yelich's 10 his 2019 kneecap fracture; neither had a stint, but both ended a season.

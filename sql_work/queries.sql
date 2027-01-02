@@ -134,3 +134,39 @@ WHERE injury LIKE '%hamstring%'
 GROUP BY player_name 
 ORDER BY hamstring_count DESC;
 
+-- Top 5 players by IL days from stints that started in 2026 (julianday, strftime, LIMIT)
+-- Totals include offseason days when the return came after the season
+SELECT player_name,SUM((julianday(return_date) - julianday(start_date))) as injury_days, COUNT(*) AS stints
+FROM injuries
+WHERE strftime('%Y', start_date) = '2026'
+GROUP BY player_name
+ORDER BY injury_days DESC
+LIMIT 5;
+
+-- ACL/MCL/UCL stints per player
+SELECT player_name, COUNT(*) as ligament_injury_count
+FROM injuries
+WHERE ( injury LIKE '%ACL%' OR injury LIKE '%MCL%' OR injury LIKE '%UCL%' OR injury LIKE '%Tommy John%' ) AND injury NOT LIKE '%mono%'
+GROUP BY player_name 
+ORDER BY ligament_injury_count DESC;
+
+-- Stints by body part (CASE WHEN on injury text; 3 stints left as Other)
+
+SELECT CASE
+           WHEN injury LIKE '%elbow%' OR injury LIKE '%UCL %' OR injury LIKE '%Tommy John%' THEN 'ELBOW'
+           WHEN injury LIKE '%shoulder%' OR injury LIKE '%rotator cuff%' OR injury LIKE '%scapula%' THEN 'SHOULDER'
+           WHEN injury LIKE '%hamstring%' THEN 'HAMSTRING'
+           WHEN injury LIKE '%knee%' OR injury LIKE '%ACL%' OR injury LIKE '%MCL%' OR injury LIKE '%patellar%' THEN 'KNEE'
+           WHEN injury LIKE '%back%' OR injury LIKE '%lumbar%' OR injury LIKE '%spine%' THEN 'BACK'
+           WHEN injury LIKE '%hand%' OR injury LIKE '%finger%' OR injury LIKE '%thumb%' OR injury LIKE '%wrist%' OR injury LIKE '%hamate%' OR injury LIKE '%pinky%' OR injury LIKE '%metacarpal%' THEN 'HAND' 
+           WHEN injury LIKE '%hip%' OR injury LIKE '%groin%' OR injury LIKE '%adductor%' OR injury LIKE '%calf%' OR injury LIKE '%quad%' OR injury LIKE '%fibula%' THEN 'LEG/HIP'
+           WHEN injury LIKE '%forearm%' OR injury LIKE '%flexor%' OR injury LIKE '%biceps%' OR injury LIKE '%triceps%' OR injury LIKE '%arm fatigue%' THEN 'FOREARM/ARM'
+           WHEN injury LIKE '%foot%' OR injury LIKE '%ankle%' OR injury LIKE '%toe%' OR injury LIKE '%heel%' OR injury LIKE '%plantar%' OR injury LIKE '%Achilles%' THEN 'FOOT/ANKLE'
+           WHEN injury LIKE '%oblique%' OR injury LIKE '%rib%' OR injury LIKE '%lat %' OR injury LIKE '%hernia%' OR injury LIKE '%side%' THEN 'CORE'
+           WHEN injury LIKE '%concussion%'OR injury LIKE '%vision%' OR injury LIKE '%neck%' THEN 'HEAD/NECK'
+           ELSE 'OTHER'
+       END AS body_part,
+       COUNT(*) AS body_part_injuries
+FROM injuries
+GROUP BY body_part
+ORDER BY body_part_injuries DESC;
